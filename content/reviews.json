@@ -1,27 +1,39 @@
 {
   "rating": {
-    "score": 4.9,
-    "count": "300+",
-    "sample": true
+    "score": 5,
+    "count": "114",
+    "sample": false
   },
   "reviews": [
     {
-      "text": "I joined with zero coding. The trainers explained every line, and the mock interviews made the real one feel easy. Placed in my first drive.",
-      "name": "Sample student",
-      "meta": "Java Full Stack, 2026",
-      "sample": true
+      "text": "I am currently learning Python Foundation at FAANG TECH LAB, and my experience has been really good so far. The mentors are very knowledgeable and explain the concepts in a clear and detailed way. They focus strongly on the fundamentals, which makes it much easier to understand coding and build confidence.\n\nI really appreciate the way the sessions are structured because having a strong foundation is very important before moving to advanced topics. The institute also has a very good ambience and well-maintained classrooms, which makes the learning experience comfortable.",
+      "name": "aarthi raja",
+      "meta": "Google review",
+      "sample": false
     },
     {
-      "text": "The LMS is what made the difference. 300 problems in CodeArena before my interview, and the company prep pack had the exact pattern they asked.",
-      "name": "Sample student",
-      "meta": "DSA + MERN, 2025",
-      "sample": true
+      "text": "FAANG Tech Lab is a great place for students to gain practical knowledge in AI, coding, data analytics, and other emerging technologies. The sessions are interactive and focused on real-world applications. A good platform for anyone who wants to build industry-relevant skills.",
+      "name": "Sahithi Vusikonda",
+      "meta": "Google review",
+      "sample": false
     },
     {
-      "text": "As a parent I visited the campus first. The placement team called us every month with my son's progress. He is now working in Hyderabad.",
-      "name": "Sample parent",
-      "meta": "Guntur",
-      "sample": true
+      "text": "I’m really thankful to Venkat Sir and Chandana Mam from FAANG Tech Lab for their excellent Java training. Their teaching style, clarity of concepts, and practical guidance helped me build a strong foundation.\nBecause of their training, I was able to crack TCS Digital with a 7 LPA offer. Highly recommend FAANG Tech Lab to anyone looking for quality training and genuine mentorship!",
+      "name": "Bhargavi Koritala",
+      "meta": "Google review",
+      "sample": false
+    },
+    {
+      "text": "I am very thankful to FAANG Tech Lab for the guidance and support in my coding journey. Because of the training and mentorship, I was able to strengthen my problem-solving skills and technical knowledge.....\nI am happy to share that I got selected for the Infosys DSE role with a 7 LPA package. This achievement would not have been possible without the continuous support, motivation, and quality training provided here.\nSpecial thanks to VJ Sir and Chandana Mam for their constant guidance and encouragement......\nAlso, I sincerely thank CIET College for bringing FAANG training to our college and giving us this valuable opportunity....\nGrateful to all the mentors for helping me reach this milestone.",
+      "name": "Kavya Dintakurthi",
+      "meta": "Google review",
+      "sample": false
+    },
+    {
+      "text": "FAANG Tech Lab is an exceptional coding school that truly stands out for its quality education and practical approach. I had the privilege of learning Java there, and within just one month, I mastered the fundamentals and advanced concepts, including arrays. The instructors are highly skilled and dedicated, providing personalized guidance and real-world examples that make complex topics easy to understand. The rigorous curriculum, combined with hands-on projects and coding challenges, helped me build a strong foundation and boosted my confidence in programming. Thanks to FAANG Tech Lab, I now feel well-prepared to tackle real coding problems and continue my tech journey with enthusiasm. It's a place where dedication meets excellence, making it my top choice for learning coding skills efficiently.",
+      "name": "Sudheendra Sripada",
+      "meta": "Google review",
+      "sample": false
     }
   ]
 }
