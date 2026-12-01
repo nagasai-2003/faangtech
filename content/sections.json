@@ -10,7 +10,7 @@
     "nextCardTitle": "You could be next",
     "nextCardCta": "Book a free demo →",
     "nextCardBadge": "Next batch",
-    "nextCardImage": "/media/img/next-you.jpg"
+    "nextCardImage": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113196/next-you.jpg"
   },
   "stories": {
     "eyebrow": "In their words",

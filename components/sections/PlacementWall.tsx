@@ -7,6 +7,7 @@ import { Face, Sample, SectionHead, TrackedLink } from "@/components/ui/bits";
 import { useUi } from "@/components/Providers";
 import { lpa } from "@/lib/utils";
 import { track } from "@/lib/track";
+import { ASSETS, assetUrl } from "@/lib/assets";
 import { sections as S, fill } from "@/data/site";
 
 const PAGE = 9;
@@ -94,11 +95,11 @@ export function PlacementWall() {
               className="group bg-[#f3f7ff] border-2 border-dashed border-blue/40 rounded-[var(--r)] overflow-hidden grid grid-rows-[auto_1fr] transition-[box-shadow,border-color,translate] hover:-translate-y-1 hover:border-blue hover:shadow-[var(--shadow)]"
             >
               <div className="aspect-square grid place-items-center relative overflow-hidden">
-                {/* Drop an image at public/media/img/next-you.jpg (square) and it covers the silhouette; until then it hides itself. */}
+                {/* Square image from Cloudinary (lib/assets.js → ASSETS.nextYou) covers the silhouette; if it fails to load it hides itself. */}
                 {nextImg && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
-                    src={S.placements.nextCardImage || "/media/img/next-you.jpg"}
+                    src={assetUrl(S.placements.nextCardImage, ASSETS.nextYou)}
                     alt=""
                     loading="lazy"
                     onError={() => setNextImg(false)}
