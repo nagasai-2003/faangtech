@@ -4,25 +4,28 @@
       "group": "Leadership",
       "name": "Venkat Jillellamudi",
       "role": "Founder",
-      "note": "Java · 9+ yrs at JPMorgan",
+      "note": "Java • 9+ yrs at JPMorgan",
       "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113418/venkat-jillellamudi.jpg"
     },
     {
       "group": "Leadership",
       "name": "T. Naga Sai Bhavani Eswar",
       "role": "CEO",
+      "note": "Leadership • Product • Strategy",
       "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113409/naga-sai-bhavani-eswar.jpg"
     },
     {
       "group": "Trainers",
       "name": "Kamepalli Narendra",
       "role": "Technical Trainer",
+      "note": "Python • Django • ML / DL",
       "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113412/narendra-kamepalli.jpg"
     },
     {
       "group": "Trainers",
       "name": "Mansur Shaik",
       "role": "Technical Trainer",
+      "note": "Java • DSA • Spring Boot",
       "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113406/mansur-shaik.jpg"
     },
     {
