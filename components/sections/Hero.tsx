@@ -74,8 +74,9 @@ export function Hero() {
   const faces = [0, 1, 2].map((k) => top[(i + k) % top.length]);
 
   return (
-    <section ref={root} className="hero-bg relative overflow-hidden pt-[clamp(40px,6vw,80px)] pb-[clamp(56px,7vw,96px)]">
-      <div className="wrap grid lg:grid-cols-[1fr_1.15fr] gap-[clamp(28px,4vw,56px)] items-center">
+    <section ref={root} className="hero-bg relative overflow-hidden pt-[clamp(24px,3vw,44px)] pb-[clamp(56px,7vw,96px)]">
+      {/* items-start: the right column is taller (room for the floating cards), so centring pushed the copy down. */}
+      <div className="wrap grid lg:grid-cols-[1fr_1.15fr] gap-[clamp(28px,4vw,56px)] items-start">
         <div>
           <motion.span className="badge" initial={reduce ? false : { opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
             {hero.badge}

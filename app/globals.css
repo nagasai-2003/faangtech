@@ -27,7 +27,11 @@
   --shadow: 0 1px 2px rgba(11, 21, 51, 0.05), 0 12px 32px -16px rgba(11, 21, 51, 0.22);
   --r: 16px;
   --max: 1400px;
-  --nav-h: 68px;
+  /* Navbar height: logo (42px / 52px) plus ~8px breathing room above and below. */
+  --nav-h: 58px;
+}
+@media (min-width: 768px) {
+  :root { --nav-h: 64px; }
 }
 
 @layer base {

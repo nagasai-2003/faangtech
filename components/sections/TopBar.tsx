@@ -35,7 +35,7 @@ export function TopBar() {
   return (
     <>
       {announcement.show && (
-        <div className="bg-ink text-white text-[13.5px] text-center px-4 py-2.5">
+        <div className="bg-ink text-white text-[13.5px] leading-snug text-center px-4 py-1.5">
           {announcement.text} · <b className="text-yellow">{announcement.highlight}</b>
           <a href="#demo" className="font-semibold ml-2 underline-offset-2 hover:underline">
             {announcement.cta} →
