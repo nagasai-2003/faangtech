@@ -17,7 +17,7 @@ local_backend: true
 
 site_url: https://faangtechlab.com
 display_url: https://faangtechlab.com
-logo_url: /media/img/logo.jpg
+logo_url: https://res.cloudinary.com/y9l5vj96/image/upload/v1796113192/logo.jpg
 
 # Every upload from the admin lands here.
 media_folder: public/media/uploads

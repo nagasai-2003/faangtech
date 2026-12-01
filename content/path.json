@@ -4,37 +4,37 @@
       "title": "Free demo + skill check",
       "text": "We find your starting level.",
       "detail": "Sit in a real class, then take a short skill check. You leave knowing where you stand and which course fits you.",
-      "image": "/media/img/path/step-1.jpg"
+      "image": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113197/step-1.jpg"
     },
     {
       "title": "Live classes",
       "text": "Taught by working engineers.",
       "detail": "Live sessions at our Guntur campus or online. Ask anything in class, and get your doubts cleared the same day.",
-      "image": "/media/img/path/step-2.jpg"
+      "image": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113199/step-2.jpg"
     },
     {
       "title": "Daily LMS practice",
       "text": "Coding problems, tests, games.",
       "detail": "After every class, practise on our LMS: coding problems, tests and brain games, with your progress tracked.",
-      "image": "/media/img/path/step-3.jpg"
+      "image": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113200/step-3.jpg"
     },
     {
       "title": "Resume projects",
       "text": "Real apps you can show.",
       "detail": "Build real projects you can demo in an interview and put on your resume and GitHub.",
-      "image": "/media/img/path/step-4.jpg"
+      "image": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113202/step-4.jpg"
     },
     {
       "title": "Mock interviews",
       "text": "Company-wise preparation.",
       "detail": "Technical and HR mock rounds, prepared company by company, with written feedback after each one.",
-      "image": "/media/img/path/step-5.jpg"
+      "image": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113203/step-5.jpg"
     },
     {
       "title": "Interviews + offer",
       "text": "Our team lines them up.",
       "detail": "Our placement team lines up drives and referrals, and stays with you until you have an offer letter.",
-      "image": "/media/img/path/step-6.jpg"
+      "image": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113205/step-6.jpg"
     }
   ]
 }

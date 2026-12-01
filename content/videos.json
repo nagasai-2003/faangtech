@@ -2,12 +2,12 @@
   "ceo": {
     "name": "T. Naga Sai Bhavani Eswar",
     "role": "CEO, FAANG Tech Lab",
-    "photo": "/media/team/naga-sai-bhavani-eswar.jpg",
+    "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113409/naga-sai-bhavani-eswar.jpg",
     "quote": "If you put in the work, we won't stop until you're placed.",
     "video": {
       "title": "A message from our CEO",
-      "src": "/media/videos/ceo-message.mp4",
-      "poster": "/media/videos/ceo-message.jpg",
+      "src": "https://res.cloudinary.com/y9l5vj96/video/upload/v1796113600/ceo-message.mp4",
+      "poster": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113597/ceo-message.jpg",
       "vertical": true,
       "length": "1:18"
     }
@@ -15,7 +15,7 @@
   "demo": {
     "title": "Java demo class",
     "youtubeId": "",
-    "poster": "/media/img/f1.jpg",
+    "poster": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113189/f1.jpg",
     "length": "12 min"
   }
 }

@@ -2,184 +2,184 @@
   "students": [
     {
       "name": "Hamsini",
-      "photo": "/media/students/hamsini.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113258/hamsini.jpg",
       "company": "TCS",
-      "companyLogo": "/media/logos/tcs.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113247/tcs.jpg",
       "package": 9
     },
     {
       "name": "Bhavana",
-      "photo": "/media/students/bhavana.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113255/bhavana.jpg",
       "company": "AutoRABIT",
-      "companyLogo": "/media/logos/autorabbit.png",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113210/autorabbit.png",
       "package": 8
     },
     {
       "name": "Bharghavi",
-      "photo": "/media/students/bharghavi.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113254/bharghavi.jpg",
       "company": "TCS",
-      "companyLogo": "/media/logos/tcs.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113247/tcs.jpg",
       "package": 7
     },
     {
       "name": "Kavya",
-      "photo": "/media/students/kavya.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113262/kavya.jpg",
       "company": "Infosys",
-      "companyLogo": "/media/logos/infosys.png",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113240/infosys.png",
       "package": 7
     },
     {
       "name": "Ajay K",
-      "photo": "/media/students/ajay-k.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113249/ajay-k.jpg",
       "company": "Genesys Info X",
-      "companyLogo": "/media/logos/genesys-info-x.png",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113217/genesys-info-x.png",
       "package": 6
     },
     {
       "name": "Nitish Pradyul",
-      "photo": "/media/students/nitish-pradyul.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113304/nitish-pradyul.jpg",
       "company": "Etupyt",
-      "companyLogo": "/media/logos/etupyt.png",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113216/etupyt.png",
       "package": 6
     },
     {
       "name": "Yamini",
-      "photo": "/media/students/yamini.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113313/yamini.jpg",
       "company": "Centillion (Osmose)",
-      "companyLogo": "/media/logos/centillion.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113212/centillion.jpg",
       "package": 6
     },
     {
       "name": "Kusuma",
-      "photo": "/media/students/kusuma.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113264/kusuma.jpg",
       "company": "Spectrum Consultancy India",
-      "companyLogo": "/media/logos/spectrum.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113246/spectrum.jpg",
       "package": 6
     },
     {
       "name": "Akshay",
-      "photo": "/media/students/akshay.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113253/akshay.jpg",
       "company": "Signitives",
-      "companyLogo": "/media/logos/signitives.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113245/signitives.jpg",
       "package": 5
     },
     {
       "name": "Manasa",
-      "photo": "/media/students/manasa.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113267/manasa.jpg",
       "company": "Accenture",
-      "companyLogo": "/media/logos/accenture.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113207/accenture.jpg",
       "package": 5
     },
     {
       "name": "Mythili",
-      "photo": "/media/students/mythili.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113270/mythili.jpg",
       "company": "KijijiTech",
-      "companyLogo": "/media/logos/kijijitech.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113241/kijijitech.jpg",
       "package": 5
     },
     {
       "name": "Ajay Kumar",
-      "photo": "/media/students/ajay-kumar.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113250/ajay-kumar.jpg",
       "company": "Cognizant",
-      "companyLogo": "/media/logos/cognizant.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113213/cognizant.jpg",
       "package": 4.2
     },
     {
       "name": "Akhila",
-      "photo": "/media/students/akhila.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113251/akhila.jpg",
       "company": "Cognizant",
-      "companyLogo": "/media/logos/cognizant.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113213/cognizant.jpg",
       "package": 4
     },
     {
       "name": "Karthik",
-      "photo": "/media/students/karthik.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113261/karthik.jpg",
       "company": "Cognizant",
-      "companyLogo": "/media/logos/cognizant.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113213/cognizant.jpg",
       "package": 4
     },
     {
       "name": "Pravalika",
-      "photo": "/media/students/pravalika.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113305/pravalika.jpg",
       "company": "Cognizant",
-      "companyLogo": "/media/logos/cognizant.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113213/cognizant.jpg",
       "package": 4
     },
     {
       "name": "Varun",
-      "photo": "/media/students/varun.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113309/varun.jpg",
       "company": "TCS",
-      "companyLogo": "/media/logos/tcs.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113247/tcs.jpg",
       "package": 4
     },
     {
       "name": "Mani Shankar",
-      "photo": "/media/students/mani-shankar.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113268/mani-shankar.jpg",
       "company": "Airtel",
-      "companyLogo": "/media/logos/airtel.png",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113208/airtel.png",
       "package": 4
     },
     {
       "name": "Hotri",
-      "photo": "/media/students/hotri.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113260/hotri.jpg",
       "company": "NForceOne",
-      "companyLogo": "/media/logos/nforceone.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113243/nforceone.jpg",
       "package": 3.5
     },
     {
       "name": "Nishitha",
-      "photo": "/media/students/nishitha.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113278/nishitha.jpg",
       "company": "CriticalRiver",
-      "companyLogo": "/media/logos/criticalriver.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113215/criticalriver.jpg",
       "package": 3
     },
     {
       "name": "Vinay Kumar",
-      "photo": "/media/students/vinay-kumar.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113312/vinay-kumar.jpg",
       "company": "Image Infosystems",
-      "companyLogo": "/media/logos/image-infosystems.png",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113219/image-infosystems.png",
       "package": 3
     },
     {
       "name": "Vignesh",
-      "photo": "/media/students/vignesh.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113311/vignesh.jpg",
       "company": "CriticalRiver",
-      "companyLogo": "/media/logos/criticalriver.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113215/criticalriver.jpg",
       "package": 2.5
     },
     {
       "name": "Sai Nikhil",
-      "photo": "/media/students/sai-nikhil.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113308/sai-nikhil.jpg",
       "company": "CriticalRiver",
-      "companyLogo": "/media/logos/criticalriver.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113215/criticalriver.jpg",
       "package": 2.5
     },
     {
       "name": "Raja Mohan",
-      "photo": "/media/students/raja-mohan.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113306/raja-mohan.jpg",
       "company": "CriticalRiver",
-      "companyLogo": "/media/logos/criticalriver.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113215/criticalriver.jpg",
       "package": 2.5
     },
     {
       "name": "Narendra J",
-      "photo": "/media/students/narendra-j.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113277/narendra-j.jpg",
       "company": "CriticalRiver",
-      "companyLogo": "/media/logos/criticalriver.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113215/criticalriver.jpg",
       "package": 2.5
     },
     {
       "name": "Madhan Mohan",
-      "photo": "/media/students/madhan-mohan.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113265/madhan-mohan.jpg",
       "company": "CriticalRiver",
-      "companyLogo": "/media/logos/criticalriver.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113215/criticalriver.jpg",
       "package": 2.5
     },
     {
       "name": "Chinna Babu",
-      "photo": "/media/students/chinna-babu.jpg",
+      "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113257/chinna-babu.jpg",
       "company": "CriticalRiver",
-      "companyLogo": "/media/logos/criticalriver.jpg",
+      "companyLogo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113215/criticalriver.jpg",
       "package": 2.5
     }
   ]

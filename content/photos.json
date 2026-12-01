@@ -1,37 +1,37 @@
 {
   "campus": [
     {
-      "src": "/media/img/f2.jpg",
+      "src": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113189/f2.jpg",
       "title": "Reception",
       "alt": "Reception with the FAANG tech lab logo"
     },
     {
-      "src": "/media/img/f1.jpg",
+      "src": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113189/f1.jpg",
       "title": "AC classrooms",
       "alt": "Air-conditioned classroom with desks and chairs"
     },
     {
-      "src": "/media/img/f3.jpg",
+      "src": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113190/f3.jpg",
       "title": "Live classes, laptops on every desk",
       "alt": "Students in a live class with laptops"
     },
     {
-      "src": "/media/img/f4.jpg",
+      "src": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113193/f4.jpg",
       "title": "Our community",
       "alt": "Large group of FAANG Tech Lab students and mentors"
     }
   ],
   "gallery": [
     {
-      "src": "/media/img/f4.jpg",
+      "src": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113193/f4.jpg",
       "caption": "Batch photo"
     },
     {
-      "src": "/media/img/f3.jpg",
+      "src": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113190/f3.jpg",
       "caption": "Live class"
     },
     {
-      "src": "/media/img/f2.jpg",
+      "src": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113189/f2.jpg",
       "caption": "Campus"
     }
   ]

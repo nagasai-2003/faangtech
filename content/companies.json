@@ -2,77 +2,77 @@
   "companies": [
     {
       "name": "CriticalRiver",
-      "logo": "/media/logos/criticalriver.jpg",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113215/criticalriver.jpg",
       "students": 7
     },
     {
       "name": "Cognizant",
-      "logo": "/media/logos/cognizant.jpg",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113213/cognizant.jpg",
       "students": 4
     },
     {
       "name": "TCS",
-      "logo": "/media/logos/tcs.jpg",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113247/tcs.jpg",
       "students": 3
     },
     {
       "name": "Genesys Info X",
-      "logo": "/media/logos/genesys-info-x.png",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113217/genesys-info-x.png",
       "students": 1
     },
     {
       "name": "Signitives",
-      "logo": "/media/logos/signitives.jpg",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113245/signitives.jpg",
       "students": 1
     },
     {
       "name": "AutoRABIT",
-      "logo": "/media/logos/autorabbit.png",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113210/autorabbit.png",
       "students": 1
     },
     {
       "name": "NForceOne",
-      "logo": "/media/logos/nforceone.jpg",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113243/nforceone.jpg",
       "students": 1
     },
     {
       "name": "Infosys",
-      "logo": "/media/logos/infosys.png",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113240/infosys.png",
       "students": 1
     },
     {
       "name": "Accenture",
-      "logo": "/media/logos/accenture.jpg",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113207/accenture.jpg",
       "students": 1
     },
     {
       "name": "Airtel",
-      "logo": "/media/logos/airtel.png",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113208/airtel.png",
       "students": 1
     },
     {
       "name": "Etupyt",
-      "logo": "/media/logos/etupyt.png",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113216/etupyt.png",
       "students": 1
     },
     {
       "name": "Centillion (Osmose)",
-      "logo": "/media/logos/centillion.jpg",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113212/centillion.jpg",
       "students": 1
     },
     {
       "name": "Spectrum Consultancy India",
-      "logo": "/media/logos/spectrum.jpg",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113246/spectrum.jpg",
       "students": 1
     },
     {
       "name": "Image Infosystems",
-      "logo": "/media/logos/image-infosystems.png",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113219/image-infosystems.png",
       "students": 1
     },
     {
       "name": "KijijiTech",
-      "logo": "/media/logos/kijijitech.jpg",
+      "logo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113241/kijijitech.jpg",
       "students": 1
     }
   ]

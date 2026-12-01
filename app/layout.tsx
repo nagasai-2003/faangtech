@@ -5,6 +5,7 @@ import { Providers } from "@/components/Providers";
 import { Analytics } from "@/components/Analytics";
 import { site } from "@/data/site";
 import { faq } from "@/data/content";
+import { ASSETS } from "@/lib/assets";
 
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["500", "600", "700", "800"], variable: "--font-jakarta", display: "swap" });
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: site.seo?.shareTitle || site.seo?.title || site.name,
     description: site.description,
-    images: [{ url: site.seo?.shareImage || "/media/img/f4.jpg", alt: site.name }],
+    images: [{ url: site.seo?.shareImage || ASSETS.img.f4, alt: site.name }],
     locale: "en_IN",
   },
   twitter: { card: "summary_large_image" },
@@ -38,7 +39,7 @@ const jsonLd = [
     name: site.name,
     legalName: site.legalName,
     url: site.url,
-    logo: `${site.url}/media/img/logo.jpg`,
+    logo: ASSETS.img.logo,
     email: site.email,
     telephone: site.phone,
     address: { "@type": "PostalAddress", streetAddress: site.address, addressLocality: "Guntur", addressRegion: "Andhra Pradesh", addressCountry: "IN" },

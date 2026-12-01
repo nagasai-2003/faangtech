@@ -9,6 +9,7 @@ import { ceo, hero, stats } from "@/data/site";
 import { Face, Sample, TrackedLink } from "@/components/ui/bits";
 import { useUi } from "@/components/Providers";
 import { lpa } from "@/lib/utils";
+import { ASSETS } from "@/lib/assets";
 
 // Hero cards rotate through students placed at ₹5 LPA or more.
 const HERO_MIN_LPA = Number(hero.minLpa) || 0;
@@ -117,7 +118,7 @@ export function Hero() {
         <div className="relative pl-0 sm:pl-[30px] pt-2.5 pb-0 sm:pb-10">
           <div className="hero-photo relative rounded-[22px] overflow-hidden card-shadow aspect-[4/3.4]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={hero.photo || "/media/img/f3.jpg"} alt={hero.photoLabel || "FAANG Tech Lab campus"} className="w-full h-full object-cover scale-110" fetchPriority="high" />
+            <img src={hero.photo || ASSETS.img.f3} alt={hero.photoLabel || "FAANG Tech Lab campus"} className="w-full h-full object-cover scale-110" fetchPriority="high" />
             <span className="live-dot absolute top-3.5 left-3.5 bg-white/95 rounded-full px-3 py-1.5 text-[12.5px] font-semibold flex gap-2 items-center">
               {hero.photoLabel}
             </span>

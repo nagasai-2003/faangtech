@@ -1,5 +1,6 @@
 import { courses } from "@/data/content";
 import { site } from "@/data/site";
+import { ASSETS } from "@/lib/assets";
 
 export function Footer() {
   return (
@@ -7,7 +8,7 @@ export function Footer() {
       <div className="wrap grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-8">
         <div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/media/img/logo.jpg" alt="FAANG tech lab" className="h-[38px] w-auto mb-3" />
+          <img src={ASSETS.img.logo} alt="FAANG tech lab" className="h-[38px] w-auto mb-3" />
           <p className="text-muted text-[14.5px] max-w-[40ch]">{site.footer?.blurb}</p>
         </div>
         <div>

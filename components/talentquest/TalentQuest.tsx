@@ -7,6 +7,7 @@ import { site, wa } from "@/data/site";
 import { Reveal, SectionHead, TrackedLink } from "@/components/ui/bits";
 import { Footer } from "@/components/sections/Footer";
 import { track } from "@/lib/track";
+import { ASSETS } from "@/lib/assets";
 
 // Same look as the rest of faangtechlab.com: white, brand blue, Plus Jakarta / Inter, the site's buttons and cards.
 
@@ -47,7 +48,7 @@ function Header() {
       <div className="wrap flex items-center justify-between gap-4 h-[var(--nav-h)]">
         <a href="/" aria-label="FAANG Tech Lab home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/media/img/logo.jpg" alt="FAANG tech lab, The Coding School" className="h-[42px] md:h-[52px] w-auto" />
+          <img src={ASSETS.img.logo} alt="FAANG tech lab, The Coding School" className="h-[42px] md:h-[52px] w-auto" />
         </a>
         <nav aria-label="TalentQuest" className="hidden lg:block">
           <ul className="flex gap-7 text-[15px] font-medium text-ink2">
@@ -114,7 +115,7 @@ function RegCard() {
       <div className="px-6 pt-6 pb-5 grid gap-4">
         <div className="flex items-center justify-between gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/media/img/logo.jpg" alt="" className="h-9 w-auto" />
+          <img src={ASSETS.img.logo} alt="" className="h-9 w-auto" />
         </div>
         <div>
           <b className="block font-display text-[26px] font-extrabold tracking-[-0.03em] leading-none">
