@@ -10,10 +10,10 @@
   "line1": "Walk in a student. ",
   "line2": "Walk out",
   "stats": {
-    "sample": true,
+    "sample": false,
     "boxes": [
       {
-        "value": 500,
+        "value": 26,
         "suffix": "+",
         "label": "students placed"
       },
@@ -24,12 +24,12 @@
         "label": "highest package"
       },
       {
-        "value": 80,
+        "value": 15,
         "suffix": "+",
         "label": "hiring companies"
       },
       {
-        "value": 4.9,
+        "value": 5,
         "decimals": 1,
         "suffix": "★",
         "label": "Google rating"
