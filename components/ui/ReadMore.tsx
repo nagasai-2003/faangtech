@@ -2,10 +2,29 @@
 
 import { useEffect, useRef, useState } from "react";
 
-/** Text clamped to `lines` lines, with a "Read more" / "Read less" toggle shown only when it actually overflows. */
-export function ReadMore({ text, lines = 6, className = "" }: { text: string; lines?: number; className?: string }) {
+/**
+ * Text clamped to `lines` lines, with a "Read more" / "Read less" toggle shown only when it actually overflows.
+ * Pass `open` + `onToggle` to control it from outside (e.g. to keep duplicated marquee copies in sync).
+ */
+export function ReadMore({
+  text,
+  lines = 6,
+  className = "",
+  open: openProp,
+  onToggle,
+  tabIndex,
+}: {
+  text: string;
+  lines?: number;
+  className?: string;
+  open?: boolean;
+  onToggle?: () => void;
+  tabIndex?: number;
+}) {
   const ref = useRef<HTMLParagraphElement>(null);
-  const [open, setOpen] = useState(false);
+  const [openState, setOpenState] = useState(false);
+  const open = openProp ?? openState;
+  const toggle = onToggle ?? (() => setOpenState((o) => !o));
   const [overflows, setOverflows] = useState(false);
 
   useEffect(() => {
@@ -32,7 +51,8 @@ export function ReadMore({ text, lines = 6, className = "" }: { text: string; li
       {(overflows || open) && (
         <button
           type="button"
-          onClick={() => setOpen((o) => !o)}
+          onClick={toggle}
+          tabIndex={tabIndex}
           aria-expanded={open}
           className="text-sm font-semibold text-blue hover:underline underline-offset-2 cursor-pointer"
         >

@@ -107,6 +107,12 @@
   .track-rev { animation-direction: reverse; }
   .marq:hover .track { animation-play-state: paused; }
 
+  /* vertical marquee (review columns): two identical copies, slide by half, fade top and bottom */
+  .vmarq { height: clamp(480px, 72vh, 680px); overflow: hidden; mask-image: linear-gradient(180deg, transparent, #000 12%, #000 88%, transparent); }
+  .vtrack { animation: vslide 90s linear infinite; }
+  .vtrack-rev { animation-direction: reverse; }
+  .vmarq:hover .vtrack, .vmarq:focus-within .vtrack { animation-play-state: paused; }
+
   /* path rail */
   .rail-fill { transform-origin: left; transform: scaleX(var(--p, 1)); }
   @media (max-width: 860px) { .rail-fill { transform: scaleY(var(--p, 1)); transform-origin: top; } }
@@ -119,9 +125,16 @@
   .field { font-size: 16px; padding: 13px 14px; border: 1px solid var(--color-line); border-radius: 12px; background: var(--color-paper); color: var(--color-ink); width: 100%; }
   .field:focus { outline: none; border-color: var(--color-blue); box-shadow: 0 0 0 4px var(--color-blue-50); }
   .chip-input { position: absolute; opacity: 0; pointer-events: none; }
-  .chip-label { display: inline-flex; font-size: 14px; font-weight: 600; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--color-line); cursor: pointer; }
+  .chip-label { display: inline-flex; align-items: center; min-height: 42px; font-size: 14px; font-weight: 600; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--color-line); background: var(--color-paper); cursor: pointer; transition: border-color 0.15s, background-color 0.15s, color 0.15s; }
+  .chip-label:hover { border-color: var(--color-ink2); }
   .chip-input:checked + .chip-label { background: var(--color-ink); color: #fff; border-color: var(--color-ink); }
-  .chip-input:focus-visible + .chip-label { outline: 2.5px solid var(--color-blue); outline-offset: 2px; }
+  .chip-input:focus-visible + .chip-label, .chip-input:focus-visible + .mode-label { outline: 2.5px solid var(--color-blue); outline-offset: 2px; }
+  /* campus / online option cards */
+  .mode-label { display: flex; align-items: center; gap: 10px; height: 100%; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--color-line); background: var(--color-paper); cursor: pointer; transition: border-color 0.15s, background-color 0.15s, box-shadow 0.15s; }
+  .mode-label:hover { border-color: var(--color-ink2); }
+  .mode-dot { flex: none; width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--color-line); background: var(--color-paper); transition: border-color 0.15s, box-shadow 0.15s; }
+  .chip-input:checked + .mode-label { border-color: var(--color-blue); background: var(--color-blue-50); box-shadow: 0 0 0 1px var(--color-blue); }
+  .chip-input:checked + .mode-label .mode-dot { border-color: var(--color-blue); box-shadow: inset 0 0 0 4px var(--color-paper); background: var(--color-blue); }
 
   .code { background: #0f1a36; color: #dbe6ff; border-radius: 12px; padding: 16px; font-family: var(--font-mono); font-size: 13px; line-height: 1.7; overflow: hidden; white-space: pre; }
   .code .k { color: #8fb6ff; }
@@ -139,9 +152,13 @@
 }
 
 @keyframes slide { to { transform: translateX(-50%); } }
+@keyframes vslide { to { transform: translateY(-50%); } }
 @keyframes pulse { 50% { opacity: 0.3; } }
 @keyframes rise { from { transform: translateY(20px); opacity: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  /* No auto-scroll: let each review column scroll by hand and drop the looping copy. */
+  .vmarq { overflow-y: auto; }
+  .vdup { display: none; }
 }
