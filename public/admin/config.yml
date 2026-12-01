@@ -359,6 +359,7 @@ collections:
               - { label: "Small heading", name: eyebrow, widget: string }
               - { label: "Heading", name: title, widget: string }
               - { label: "Form title", name: formTitle, widget: string }
+              - { label: "Courses in the booking form", name: courses, widget: list, required: false, hint: "One course per line, in the order shown. Leave empty to use the course names from the Courses section." }
           - label: "LMS tour"
             name: lms
             widget: object
@@ -444,7 +445,7 @@ collections:
                 options: ["Leadership", "Trainers", "Operations & marketing", "AI research interns", "Campus ambassadors"]
               - { label: "Name", name: name, widget: string }
               - { label: "Role", name: role, widget: string }
-              - { label: "Extra line", name: note, widget: string, required: false, hint: "Optional, e.g. Java · 9+ yrs at JPMorgan" }
+              - { label: "Expertise line", name: note, widget: string, required: false, hint: "Optional, shown with a briefcase icon. Separate items with •, e.g. Java • DSA • Spring Boot" }
               - { label: "Photo", name: photo, widget: image, hint: "Portrait 4:5, at least 640×800." }
 
   # ───────────────────────────── TALENTQUEST ─────────────────────────────

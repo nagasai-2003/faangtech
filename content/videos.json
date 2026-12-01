@@ -13,9 +13,9 @@
     }
   },
   "demo": {
-    "title": "Java demo class",
+    "title": "Demo class",
     "youtubeId": "",
-    "poster": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113189/f1.jpg",
-    "length": "12 min"
+    "poster": "",
+    "length": ""
   }
 }

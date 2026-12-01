@@ -29,7 +29,16 @@
   "demo": {
     "eyebrow": "Watch before you join",
     "title": "See a real class. Then sit in the next one free.",
-    "formTitle": "Book your free demo seat"
+    "formTitle": "Book your free demo seat",
+    "courses": [
+      "Python Full Stack",
+      "Java Full Stack",
+      "Data Analytics",
+      "Data Science",
+      "DSA",
+      "Python Foundation",
+      "Java Foundation"
+    ]
   },
   "lms": {
     "eyebrow": "Built in-house",
