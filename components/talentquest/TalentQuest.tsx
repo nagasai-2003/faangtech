@@ -2,7 +2,7 @@
 
 import { useEffect, useState, type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { tq, tqDate } from "@/data/talentquest";
+import { tq, tqDate, tqWindow } from "@/data/talentquest";
 import { site, wa } from "@/data/site";
 import { Reveal, SectionHead, TrackedLink } from "@/components/ui/bits";
 import { Footer } from "@/components/sections/Footer";
@@ -153,7 +153,9 @@ function Hero() {
   const reduce = useReducedMotion();
   const facts = [
     { v: tqDate(tq.examDate), k: "exam date" },
-    { v: tqDate(tq.registrationCloses), k: "register by" },
+    tq.registrationOpens
+      ? { v: tqWindow(tq.registrationOpens, tq.registrationCloses), k: "registration" }
+      : { v: tqDate(tq.registrationCloses), k: "register by" },
     { v: tq.mode, k: "mode" },
     { v: `Up to ${tq.scholarshipPool}`, k: "in scholarships" },
   ];
@@ -253,7 +255,52 @@ function TestLink() {
   );
 }
 
-const BENEFIT_ICONS = ["🎓", "💻", "🧭", "🤝"];
+// Line icons (stroke = currentColor). Chosen by the card title, falling back to position.
+const BENEFIT_ICONS: Record<string, ReactNode> = {
+  cap: (
+    <>
+      <path d="m2 9 10-5 10 5-10 5-10-5Z" />
+      <path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 9v5" />
+    </>
+  ),
+  laptop: (
+    <>
+      <rect x="4" y="5" width="16" height="11" rx="1.5" />
+      <path d="M2 19h20M9.5 9.5 8 11l1.5 1.5M14.5 9.5 16 11l-1.5 1.5" />
+    </>
+  ),
+  compass: (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <path d="m15.5 8.5-2 5-5 2 2-5 5-2Z" />
+    </>
+  ),
+  handshake: (
+    <>
+      <path d="m11 17 2 2a1.4 1.4 0 0 0 2-2" />
+      <path d="m14 14 2.5 2.5a1.4 1.4 0 0 0 2-2L15 11l-3 1.5a1.8 1.8 0 0 1-2.2-2.7L12.5 7l3-1 4.5 4" />
+      <path d="M21 13 17 9M3 11l4-4 4 1M5 13l2.5 2.5a1.4 1.4 0 0 0 2-2" />
+    </>
+  ),
+};
+const BENEFIT_ORDER = ["cap", "laptop", "compass", "handshake"];
+function benefitIcon(title: string, i: number) {
+  const t = title.toLowerCase();
+  const key = /scholar|fee|lakh|prize/.test(t)
+    ? "cap"
+    : /train|class|learn|course/.test(t)
+      ? "laptop"
+      : /mentor|guid|career/.test(t)
+        ? "compass"
+        : /placement|job|referr|interview/.test(t)
+          ? "handshake"
+          : BENEFIT_ORDER[i % BENEFIT_ORDER.length];
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" className="w-[22px] h-[22px]" aria-hidden>
+      {BENEFIT_ICONS[key]}
+    </svg>
+  );
+}
 
 function Benefits() {
   return (
@@ -264,8 +311,8 @@ function Benefits() {
           {tq.benefits.map((b, i) => (
             <Reveal key={b.title} delay={i * 0.05}>
               <div className={`h-full rounded-[var(--r)] p-5 grid gap-2 content-start border transition-[translate,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow)] ${i === 0 ? "bg-blue-50 border-[#cddcfb]" : "bg-paper border-line"}`}>
-                <span aria-hidden className={`w-11 h-11 rounded-xl grid place-items-center text-xl ${i === 0 ? "bg-paper" : "bg-soft"}`}>
-                  {BENEFIT_ICONS[i % BENEFIT_ICONS.length]}
+                <span aria-hidden className={`w-11 h-11 rounded-xl grid place-items-center text-blue ${i === 0 ? "bg-paper" : "bg-blue-50"}`}>
+                  {benefitIcon(b.title, i)}
                 </span>
                 <b className="font-display text-[18px] leading-snug tracking-[-0.01em]">{b.title}</b>
                 <span className="text-[14.5px] text-muted">{b.text}</span>

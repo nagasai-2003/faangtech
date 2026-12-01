@@ -51,7 +51,7 @@ collections:
                 name: course
                 widget: select
                 required: false
-                options: ["Java FS", "MERN", "Python", "DSA", "AI", "Cybersecurity"]
+                options: ["Python FS", "Java FS", "Data Analytics", "Data Science", "DSA", "Python Foundations", "Java Foundations"]
                 hint: "Optional. When filled, a course filter appears on the wall."
               - { label: "Year placed", name: year, widget: number, value_type: int, required: false, hint: "Optional, e.g. 2026. Adds a year filter." }
               - { label: "Degree", name: degree, widget: string, required: false, hint: "Optional, e.g. B.Tech CSE, 2025" }
@@ -130,6 +130,7 @@ collections:
         fields:
           - { label: "Show the strip", name: show, widget: boolean, default: true }
           - { label: "Text", name: text, widget: string, hint: "e.g. New Java Full Stack batch starts 1 December" }
+          - { label: "Link", name: link, widget: string, required: false, hint: "Where the link text goes, e.g. https://faang.triadlms.in/o/talent-quest. Leave empty to scroll to the demo booking form." }
           - { label: "Highlighted part", name: highlight, widget: string, required: false, hint: "e.g. 9 seats left" }
           - { label: "Link text", name: cta, widget: string, required: false, hint: "e.g. Reserve a free demo seat" }
 
@@ -462,6 +463,7 @@ collections:
           - { label: "Registration link", name: registerUrl, widget: string, required: false, hint: "Google Form / LMS link. If empty, Register buttons open WhatsApp." }
           - { label: "Test link", name: testUrl, widget: string, required: false, hint: "Paste on exam day. The page turns green and shows 'Start the test'." }
           - { label: "Results link", name: resultsUrl, widget: string, required: false, hint: "Optional. Shows a 'See the results' link." }
+          - { label: "Registration opens", name: registrationOpens, widget: datetime, required: false, format: "YYYY-MM-DD", date_format: "DD MMM YYYY", time_format: false, picker_utc: false, hint: "Optional. With a closing date, the page shows the window, e.g. 2 Dec – 31 Dec 2026." }
           - { label: "Registration closes", name: registrationCloses, widget: datetime, required: false, format: "YYYY-MM-DDTHH:mm", date_format: "DD MMM YYYY", time_format: "h:mm A", picker_utc: false, hint: "India time. Shows a live countdown." }
           - { label: "Exam date & time", name: examDate, widget: datetime, required: false, format: "YYYY-MM-DDTHH:mm", date_format: "DD MMM YYYY", time_format: "h:mm A", picker_utc: false }
           - { label: "Results date", name: resultsDate, widget: datetime, required: false, format: "YYYY-MM-DDTHH:mm", date_format: "DD MMM YYYY", time_format: "h:mm A", picker_utc: false }

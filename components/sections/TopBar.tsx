@@ -14,6 +14,17 @@ const LINKS = [
   ["#faq", "FAQ"],
 ] as const;
 
+const TQ_BTN = "btn btn-sm !bg-yellow !text-ink hover:!bg-[#ffd21a] !shadow-[0_8px_18px_-12px_rgba(180,140,0,0.9)]";
+
+function Trophy() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 flex-none" aria-hidden>
+      <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z" />
+      <path d="M17 6h3v2a3 3 0 0 1-3 3M7 6H4v2a3 3 0 0 0 3 3" />
+    </svg>
+  );
+}
+
 export function TopBar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
@@ -37,9 +48,23 @@ export function TopBar() {
       {announcement.show && (
         <div className="bg-ink text-white text-[13.5px] leading-snug text-center px-4 py-1.5">
           {announcement.text} · <b className="text-yellow">{announcement.highlight}</b>
-          <a href="#demo" className="font-semibold ml-2 underline-offset-2 hover:underline">
-            {announcement.cta} →
-          </a>
+          {announcement.cta &&
+            (announcement.link ? (
+              <TrackedLink
+                event="announcement_link"
+                params={{ where: "announcement" }}
+                href={announcement.link}
+                target="_blank"
+                rel="noopener"
+                className="font-semibold ml-2 underline underline-offset-2 hover:text-yellow"
+              >
+                {announcement.cta} →
+              </TrackedLink>
+            ) : (
+              <a href="#demo" className="font-semibold ml-2 underline-offset-2 hover:underline">
+                {announcement.cta} →
+              </a>
+            ))}
         </div>
       )}
       <header
@@ -52,10 +77,10 @@ export function TopBar() {
             <img src={ASSETS.img.logo} alt="FAANG tech lab, The Coding School" className="h-[42px] md:h-[52px] w-auto" />
           </a>
           <nav aria-label="Main" className="hidden lg:block">
-            <ul className="flex gap-7 text-[15px] font-medium text-ink2">
+            <ul className="flex gap-5 xl:gap-7 text-[15px] font-medium text-ink2">
               {LINKS.map(([href, label]) => (
                 <li key={href}>
-                  <a href={href} className="hover:text-blue">
+                  <a href={href} className="hover:text-blue whitespace-nowrap">
                     {label}
                   </a>
                 </li>
@@ -63,7 +88,11 @@ export function TopBar() {
             </ul>
           </nav>
           <div className="flex gap-2.5 items-center">
-            <TrackedLink event="contact_call" className="btn btn-out btn-sm hidden lg:inline-flex" href={site.phoneHref}>
+            <TrackedLink event="tq_nav" params={{ where: "nav" }} className={`${TQ_BTN} hidden md:inline-flex`} href="/talent-quest/">
+              <Trophy />
+              Talent Quest
+            </TrackedLink>
+            <TrackedLink event="contact_call" className="btn btn-out btn-sm hidden xl:inline-flex" href={site.phoneHref}>
               {site.phone}
             </TrackedLink>
             <TrackedLink event="cta_demo" params={{ where: "nav" }} className="btn btn-sm" href="#demo">
@@ -93,7 +122,11 @@ export function TopBar() {
                 {label}
               </a>
             ))}
-            <a className="btn mt-4" href="#demo">
+            <a className={`${TQ_BTN} !text-[15px] !py-3 mt-4`} href="/talent-quest/">
+              <Trophy />
+              FAANG Talent Quest
+            </a>
+            <a className="btn" href="#demo">
               Book a free demo class
             </a>
             <a className="btn btn-out" href={site.phoneHref}>

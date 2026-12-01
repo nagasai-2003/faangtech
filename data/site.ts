@@ -18,7 +18,8 @@ export const site = {
   social: merge({ linkedin: "", instagram: "", youtube: "" }, settings.social),
 };
 
-export type Announcement = { show: boolean; text: string; highlight?: string; cta?: string };
+/** `link`: where the strip's link goes (a URL opens in a new tab); empty = the demo booking form. */
+export type Announcement = { show: boolean; text: string; highlight?: string; cta?: string; link?: string };
 export const announcement = merge<Announcement>({ show: false, text: "" }, announcementJson);
 
 export type Stat = { value: number; prefix?: string; suffix?: string; decimals?: number; label: string };

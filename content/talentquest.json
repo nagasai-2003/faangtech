@@ -1,6 +1,6 @@
 {
   "mode": "Online",
-  "resultsDate": "2026-10-31T11:58",
+  "resultsDate": "",
   "topics": [
     {
       "title": "Quantitative aptitude",
@@ -72,12 +72,13 @@
     }
   ],
   "name": "FAANG TalentQuest",
-  "registerUrl": "www.google.com",
-  "examDate": "2026-11-30T11:58",
+  "registerUrl": "https://faang.triadlms.in/o/talent-quest",
+  "examDate": "",
   "eligibility": "College students of any branch and year, and recent graduates",
   "tagline": "A National-Level Talent & Scholarship Examination",
   "duration": "",
-  "registrationCloses": "2026-11-30T11:58",
+  "registrationOpens": "2026-12-02",
+  "registrationCloses": "2026-12-31T23:59",
   "faq": [
     {
       "q": "Who can take FAANG TalentQuest?",
