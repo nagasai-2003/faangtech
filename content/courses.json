@@ -1,9 +1,24 @@
 {
   "courses": [
     {
+      "name": "Python Full Stack",
+      "role": "Python full-stack developer",
+      "duration": "4 months",
+      "mode": "Campus or online",
+      "needs": "Nothing, we start from zero",
+      "learn": [
+        "Core Python and OOP",
+        "Django and REST APIs",
+        "SQL and databases",
+        "React front end",
+        "DSA for interviews",
+        "2 resume projects"
+      ]
+    },
+    {
       "name": "Java Full Stack",
       "role": "Java backend developer",
-      "duration": "5 months",
+      "duration": "4 months",
       "mode": "Campus or online",
       "needs": "Nothing, we start from zero",
       "learn": [
@@ -16,9 +31,39 @@
       ]
     },
     {
+      "name": "Data Analytics",
+      "role": "Data analyst",
+      "duration": "4 months",
+      "mode": "Campus or online",
+      "needs": "Nothing, we start from zero",
+      "learn": [
+        "Excel for analysis",
+        "SQL for data",
+        "Python with pandas",
+        "Power BI dashboards",
+        "Statistics basics",
+        "Capstone project"
+      ]
+    },
+    {
+      "name": "Data Science",
+      "role": "Data scientist (junior)",
+      "duration": "4 months",
+      "mode": "Campus or online",
+      "needs": "Basic Python helps",
+      "learn": [
+        "Python, NumPy and pandas",
+        "Statistics and probability",
+        "Machine learning",
+        "Deep learning basics",
+        "Data visualisation",
+        "Capstone project"
+      ]
+    },
+    {
       "name": "DSA",
       "role": "Problem solver for product companies",
-      "duration": "3 months",
+      "duration": "2 months",
       "mode": "Campus or online",
       "needs": "Any one language",
       "learn": [
@@ -31,63 +76,33 @@
       ]
     },
     {
-      "name": "MERN Stack",
-      "role": "Full-stack web developer",
-      "duration": "5 months",
-      "mode": "Campus or online",
-      "needs": "HTML and CSS basics",
-      "learn": [
-        "MongoDB and Express",
-        "React and Node.js",
-        "Auth and payments",
-        "Real-time apps",
-        "Deploy to the cloud",
-        "2 resume projects"
-      ]
-    },
-    {
-      "name": "Python",
-      "role": "Python developer",
-      "duration": "4 months",
+      "name": "Python Foundations",
+      "role": "Confident Python programmer",
+      "duration": "1 month",
       "mode": "Campus or online",
       "needs": "Nothing, we start from zero",
       "learn": [
-        "Python from zero",
-        "Automation scripts",
-        "FastAPI back ends",
-        "SQL and pandas",
-        "DSA in Python",
-        "1 resume project"
+        "Variables, loops and functions",
+        "Strings, lists and dictionaries",
+        "OOP basics",
+        "Files and error handling",
+        "Problem-solving practice",
+        "Daily coding on our LMS"
       ]
     },
     {
-      "name": "AI",
-      "role": "AI / ML engineer (junior)",
-      "duration": "5 months",
+      "name": "Java Foundations",
+      "role": "Confident Java programmer",
+      "duration": "1 month",
       "mode": "Campus or online",
-      "needs": "Python",
+      "needs": "Nothing, we start from zero",
       "learn": [
-        "Machine learning",
-        "Deep learning basics",
-        "NLP and LLMs",
-        "RAG and agents",
-        "Model deployment",
-        "1 AI project"
-      ]
-    },
-    {
-      "name": "Cybersecurity",
-      "role": "Security analyst (junior)",
-      "duration": "4 months",
-      "mode": "Campus",
-      "needs": "Networking basics",
-      "learn": [
-        "Network defence",
-        "Ethical hacking labs",
-        "Web app security",
-        "SOC basics",
-        "Certification prep",
-        "Hands-on labs"
+        "Syntax and control flow",
+        "Methods and arrays",
+        "OOP: classes and inheritance",
+        "Strings and collections basics",
+        "Exception handling",
+        "Daily coding on our LMS"
       ]
     }
   ]

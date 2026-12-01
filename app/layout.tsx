@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: site.seo?.title || site.name,
   description: site.description,
-  keywords: ["coding institute Guntur", "Java full stack Guntur", "placement training Guntur", "DSA course", "MERN stack course", "FAANG Tech Lab"],
+  keywords: ["coding institute Guntur", "Java full stack Guntur", "placement training Guntur", "DSA course", "Python full stack Guntur", "data analytics course Guntur", "data science course Guntur", "FAANG Tech Lab"],
   alternates: { canonical: "/" },
   icons: { icon: "/favicon.ico", apple: "/apple-touch-icon.png" },
   openGraph: {

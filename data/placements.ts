@@ -12,7 +12,7 @@ import placementsJson from "@/content/placements.json";
 // video:        optional YouTube id of a short clip of this student
 // offer:        optional image of the offer letter with personal details blurred
 
-export type Course = "Java FS" | "MERN" | "Python" | "DSA" | "AI" | "Cybersecurity";
+export type Course = "Python FS" | "Java FS" | "Data Analytics" | "Data Science" | "DSA" | "Python Foundations" | "Java Foundations";
 
 export type Placement = {
   name: string;

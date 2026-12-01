@@ -6,14 +6,14 @@
   "ctaPrimary": "Book a free demo class",
   "photo": "https://res.cloudinary.com/y9l5vj96/image/upload/v1796113190/f3.jpg",
   "highlight": "placed.",
-  "lead": "Live classes in Java, DSA, MERN, Python, AI and Cybersecurity, taught by working engineers at our Guntur campus and online. Our placement team stays with you until you have an offer letter.",
+  "lead": "Live classes in Python and Java Full Stack, Data Analytics, Data Science and DSA, taught by working engineers at our Guntur campus and online. Our placement team stays with you until you have an offer letter.",
   "line1": "Walk in a student. ",
   "line2": "Walk out",
   "stats": {
     "sample": false,
     "boxes": [
       {
-        "value": 26,
+        "value": 100,
         "suffix": "+",
         "label": "students placed"
       },
@@ -24,7 +24,7 @@
         "label": "highest package"
       },
       {
-        "value": 15,
+        "value": 45,
         "suffix": "+",
         "label": "hiring companies"
       },
