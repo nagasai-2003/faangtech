@@ -5,6 +5,7 @@ import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { campus } from "@/data/content";
 import { pad2 } from "@/lib/utils";
+import { sections as S } from "@/data/site";
 
 /** Desktop: the section pins and the photos walk past one by one as you scroll. Phone: swipe. */
 export function CampusTour() {
@@ -45,9 +46,9 @@ export function CampusTour() {
       <div className="wrap">
         <div className="grid gap-5 mb-[clamp(28px,4vw,48px)] md:grid-cols-[1fr_auto] md:items-end">
           <div className="grid gap-3">
-            <span className="eyebrow !text-[#8fb6ff]">Our campus · Lakshmipuram, Guntur</span>
-            <h2 className="h2 text-white">Step inside</h2>
-            <p className="lead !text-[#b8c2da]">Come for a visit any day. Parents welcome.</p>
+            <span className="eyebrow !text-[#8fb6ff]">{S.campus.eyebrow}</span>
+            <h2 className="h2 text-white">{S.campus.title}</h2>
+            <p className="lead !text-[#b8c2da]">{S.campus.lead}</p>
           </div>
           <span className="font-mono text-[#b8c2da]" aria-hidden>
             {pad2(n)} / {pad2(campus.length)}

@@ -7,6 +7,7 @@ import { Reveal, SectionHead } from "@/components/ui/bits";
 import { useUi } from "@/components/Providers";
 import { VideoPoster } from "@/components/sections/CeoMessage";
 import { track } from "@/lib/track";
+import { sections as S } from "@/data/site";
 
 const ENDPOINT = process.env.NEXT_PUBLIC_LEAD_ENDPOINT;
 const ACCESS_KEY = process.env.NEXT_PUBLIC_LEAD_ACCESS_KEY;
@@ -80,7 +81,7 @@ export function LeadForm({ idPrefix = "lead" }: { idPrefix?: string }) {
 
   return (
     <form onSubmit={submit} noValidate className="grid gap-3.5">
-      <h3 className="text-2xl font-extrabold">Book your free demo seat</h3>
+      <h3 className="text-2xl font-extrabold">{S.demo.formTitle}</h3>
       <label htmlFor={`${idPrefix}-name`} className="grid gap-1.5 text-sm font-semibold text-ink2">
         Your name
         <input id={`${idPrefix}-name`} name="name" autoComplete="name" placeholder="e.g. Ravi Teja" className="field font-normal" required />
@@ -133,7 +134,7 @@ export function DemoClass() {
   return (
     <section id="demo" className="section bg-soft">
       <div className="wrap">
-        <SectionHead eyebrow="Watch before you join" title="See a real class. Then sit in the next one free." />
+        <SectionHead eyebrow={S.demo.eyebrow} title={S.demo.title} />
         <div className="grid lg:grid-cols-[1.35fr_1fr] gap-[clamp(24px,4vw,48px)] items-center">
           <Reveal>
             <VideoPoster title={demoVideo.title} poster={demoVideo.poster} length={demoVideo.length} onPlay={() => openVideo(demoVideo)} />

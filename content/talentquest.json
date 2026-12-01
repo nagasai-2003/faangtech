@@ -1,0 +1,134 @@
+{
+  "mode": "Online",
+  "resultsDate": "2026-10-31T11:58",
+  "topics": [
+    {
+      "title": "Quantitative aptitude",
+      "text": "Numbers, percentages, ratios, time and work."
+    },
+    {
+      "title": "Logical reasoning",
+      "text": "Patterns, puzzles, series and arrangements."
+    },
+    {
+      "title": "Verbal ability",
+      "text": "Reading, grammar and vocabulary."
+    },
+    {
+      "title": "Programming basics",
+      "text": "Logic, loops, arrays and output prediction. Any language."
+    }
+  ],
+  "fee": "",
+  "terms": [
+    "FAANG TalentQuest is conducted by FAANG Tech Lab, Guntur. By registering, you agree to these terms.",
+    "Scholarships are fee concessions on FAANG Tech Lab programs. They are not paid out as cash and cannot be transferred to another person.",
+    "Scholarship amounts depend on rank and score. The total value of all scholarships is up to ₹10 Lakh. Not every participant receives a scholarship.",
+    "A scholarship is valid only for the program, batch and time period stated in your result message. If unused within that period, it lapses.",
+    "Registration card rewards can be claimed only by showing your card or registration ID.",
+    "Your details are used to run the test, share results and contact you about our programs. We do not sell your data.",
+    "100% placement assistance means support with resume, mock interviews, referrals and placement drives for students who complete the program and its assessments. It is not a guarantee of a job.",
+    "FAANG Tech Lab may change the test date, format, rewards or these terms. Changes are posted on this page.",
+    "In case of any dispute, the decision of FAANG Tech Lab management is final. Disputes are subject to Guntur jurisdiction."
+  ],
+  "steps": [
+    {
+      "title": "Register",
+      "text": "Fill the short form. It takes under two minutes."
+    },
+    {
+      "title": "Get your registration card",
+      "text": "You receive your registration ID. Keep the card: it unlocks rewards after the test."
+    },
+    {
+      "title": "Take the test",
+      "text": "Open the test link on exam day from a laptop or phone."
+    },
+    {
+      "title": "Results and scholarships",
+      "text": "Top scorers are contacted by our team and their scholarship is applied on enrolment."
+    }
+  ],
+  "tracks": [
+    {
+      "title": "Java Full Stack",
+      "icon": "java"
+    },
+    {
+      "title": "Python Full Stack",
+      "icon": "python"
+    },
+    {
+      "title": "AI",
+      "icon": "ai"
+    },
+    {
+      "title": "Data Science",
+      "icon": "ds"
+    },
+    {
+      "title": "Data Analytics",
+      "icon": "da"
+    }
+  ],
+  "name": "FAANG TalentQuest",
+  "registerUrl": "www.google.com",
+  "examDate": "2026-11-30T11:58",
+  "eligibility": "College students of any branch and year, and recent graduates",
+  "tagline": "A National-Level Talent & Scholarship Examination",
+  "duration": "",
+  "registrationCloses": "2026-11-30T11:58",
+  "faq": [
+    {
+      "q": "Who can take FAANG TalentQuest?",
+      "a": "College students of any branch and year, and recent graduates. You don't need to be from a computer science background."
+    },
+    {
+      "q": "Is the test online?",
+      "a": "Yes. You get the test link on this page and on WhatsApp. You can take it from a laptop or a phone."
+    },
+    {
+      "q": "What is the registration card?",
+      "a": "After registering you get a card with your registration ID. Keep it after the test: you can claim rewards from FAANG Tech Lab with it."
+    },
+    {
+      "q": "How are scholarships given?",
+      "a": "Based on your score and rank, as a fee scholarship on FAANG Tech Lab programs. Our team contacts top scorers after the results."
+    },
+    {
+      "q": "I registered but didn't get my details. What do I do?",
+      "a": "Message us on WhatsApp or call +91 81794 23238 with your name and phone number."
+    }
+  ],
+  "rules": [
+    "Each student may register and attempt the test only once. Duplicate registrations may be cancelled.",
+    "Use the same name, phone number and email you registered with. Your registration ID is needed to claim any scholarship or reward.",
+    "The test must be taken individually. Getting help from another person, sharing questions or using unfair means leads to disqualification.",
+    "Keep a stable internet connection. FAANG Tech Lab is not responsible for connectivity or device issues on the candidate's side.",
+    "Start the test within the given window. Late starts may get less time or may not be allowed.",
+    "Do not refresh, close or switch away from the test unless the instructions allow it. The test may be submitted automatically.",
+    "Scores and rankings are final as published by FAANG Tech Lab."
+  ],
+  "resultsUrl": "",
+  "promise": "Prove your talent. Earn a scholarship. Build your career in tech.",
+  "benefits": [
+    {
+      "title": "Scholarships up to ₹10 Lakh",
+      "text": "Shared among top scorers as fee scholarships on our programs."
+    },
+    {
+      "title": "Industry-focused training",
+      "text": "Live classes taught by working engineers."
+    },
+    {
+      "title": "Expert mentorship",
+      "text": "Career guidance from people who've done the job."
+    },
+    {
+      "title": "100% placement assistance",
+      "text": "Resume, mock interviews, referrals and drives."
+    }
+  ],
+  "testUrl": "",
+  "scholarshipPool": "₹10 Lakh"
+}

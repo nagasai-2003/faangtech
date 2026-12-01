@@ -4,5 +4,8 @@ import { site } from "@/data/site";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [{ url: site.url, lastModified: new Date(), changeFrequency: "weekly", priority: 1 }];
+  return [
+    { url: site.url, lastModified: new Date(), changeFrequency: "weekly", priority: 1 },
+    { url: `${site.url}/talent-quest/`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
+  ];
 }

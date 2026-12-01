@@ -7,6 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { path, type PathStep } from "@/data/content";
 import { SectionHead } from "@/components/ui/bits";
 import { useUi } from "@/components/Providers";
+import { sections as S, fill } from "@/data/site";
 
 const TINTS = ["#e8f0ff", "#e6f6ff", "#e9f8ef", "#fff4e0", "#f3ecff", "#e6f7f1"];
 
@@ -98,9 +99,9 @@ export function PlacementPath() {
       <div className="wrap">
         <SectionHead
           center
-          eyebrow="The path"
-          title="From day one to offer letter"
-          lead="Six steps. Every student goes through all of them, and the placement team joins from day one."
+          eyebrow={S.path.eyebrow}
+          title={S.path.title}
+          lead={fill(S.path.lead, path.length)}
         />
 
         <div ref={root} className="relative max-w-[1100px] mx-auto">

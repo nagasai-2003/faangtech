@@ -5,6 +5,7 @@ import { stories, type Story } from "@/data/content";
 import { SectionHead } from "@/components/ui/bits";
 import { useUi } from "@/components/Providers";
 import { gradientFor, initials } from "@/lib/utils";
+import { sections as S, fill } from "@/data/site";
 
 /** One vertical story card. On a mouse, hovering plays a silent preview; tapping opens the full video with sound. */
 function StoryCard({ s }: { s: Story }) {
@@ -71,9 +72,9 @@ export function VideoStories() {
     <section id="stories" className="section bg-soft">
       <div className="wrap">
         <SectionHead
-          eyebrow="In their words"
-          title="Hear it from our students"
-          lead={`${stories.length} students on what changed for them. Tap any card to watch with sound.`}
+          eyebrow={S.stories.eyebrow}
+          title={S.stories.title}
+          lead={fill(S.stories.lead, stories.length)}
           aside={
             <div className="flex gap-2">
               {[-1, 1].map((d) => (

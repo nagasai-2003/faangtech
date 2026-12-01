@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { ceo } from "@/data/site";
 import { Reveal, TrackedLink } from "@/components/ui/bits";
 import { useUi } from "@/components/Providers";
+import { sections as S } from "@/data/site";
 
 export function VideoPoster({ title, poster, length, onPlay }: { title: string; poster: string; length: string; onPlay: () => void }) {
   return (
@@ -79,7 +80,7 @@ export function CeoMessage() {
           <CeoVideo />
         </Reveal>
         <Reveal delay={0.1}>
-          <span className="eyebrow">Our promise</span>
+          <span className="eyebrow">{S.ceo.eyebrow}</span>
           <p className="mt-3.5 font-display text-[clamp(24px,2.8vw,34px)] font-bold leading-tight tracking-[-0.02em]">
             <span aria-hidden className="block text-[72px] leading-[.6] text-blue mb-2.5">&ldquo;</span>
             {ceo.quote}
@@ -93,7 +94,7 @@ export function CeoMessage() {
             </div>
           </div>
           <TrackedLink event="cta_demo" params={{ where: "ceo" }} className="btn" href="#demo">
-            Talk to us about your career
+            {S.ceo.cta}
           </TrackedLink>
         </Reveal>
       </div>

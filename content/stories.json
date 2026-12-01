@@ -1,0 +1,57 @@
+{
+  "videos": [
+    {
+      "name": "Nishitha",
+      "note": "B.Tech graduate · FAANG Tech",
+      "quote": "I completed my B.Tech.",
+      "src": "/media/videos/review-02-nishita.mp4",
+      "poster": "/media/videos/review-02-nishita.jpg"
+    },
+    {
+      "name": "Lokesh",
+      "note": "FAANG Tech · Placed",
+      "quote": "I was able to secure a job.",
+      "src": "/media/videos/review-04-lokesh.mp4",
+      "poster": "/media/videos/review-04-lokesh.jpg"
+    },
+    {
+      "name": "Madan",
+      "note": "FAANG Tech · Java Full Stack",
+      "quote": "I wanted to upgrade myself.",
+      "src": "/media/videos/review-03-madan.mp4",
+      "poster": "/media/videos/review-03-madan.jpg"
+    },
+    {
+      "name": "Java Full Stack student",
+      "note": "FAANG Tech · Internship",
+      "src": "/media/videos/review-08-java-student-internship.mp4",
+      "poster": "/media/videos/review-08-java-student-internship.jpg"
+    },
+    {
+      "name": "Akhila",
+      "note": "Chalapathi College & FAANG Tech · EEE",
+      "quote": "I'm from EEE background.",
+      "src": "/media/videos/review-06-akhila.mp4",
+      "poster": "/media/videos/review-06-akhila.jpg"
+    },
+    {
+      "name": "Chalapathi College student",
+      "note": "Chalapathi College & FAANG Tech",
+      "quote": "How can we build a logic?",
+      "src": "/media/videos/review-07-chalapathi-student.mp4",
+      "poster": "/media/videos/review-07-chalapathi-student.jpg"
+    },
+    {
+      "name": "Mallela Keerthi Chandrika",
+      "note": "Chalapathi Institute of Engineering",
+      "src": "/media/videos/review-01-mallela-keerthi-chandrika.mp4",
+      "poster": "/media/videos/review-01-mallela-keerthi-chandrika.jpg"
+    },
+    {
+      "name": "Sai Susitha Rangisetty",
+      "note": "Chalapathi College",
+      "src": "/media/videos/review-05-sai-susitha-rangisetty.mp4",
+      "poster": "/media/videos/review-05-sai-susitha-rangisetty.jpg"
+    }
+  ]
+}

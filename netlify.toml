@@ -1,0 +1,20 @@
+# Netlify: builds the static site from this folder. Every admin save commits to GitHub and triggers this build.
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# The admin page must always load fresh.
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+    X-Robots-Tag = "noindex, nofollow"
+
+# Photos and videos rarely change; let browsers keep them for a day.
+[[headers]]
+  for = "/media/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

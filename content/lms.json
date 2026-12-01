@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "title": "CodeArena",
+      "text": "700+ coding problems with a live judge. Write, run and submit in the browser, with hidden test cases like real company tests.",
+      "screen": "code"
+    },
+    {
+      "title": "Company prep packs",
+      "text": "Study material, past questions, coding rounds and a mock test for 25 companies, so you prepare for the exact interview.",
+      "screen": "company"
+    },
+    {
+      "title": "Proctored tests",
+      "text": "Timed tests with plagiarism checks and screen monitoring, so practice feels like the real online assessment.",
+      "screen": "test"
+    },
+    {
+      "title": "Placement readiness score",
+      "text": "One score from your coding, aptitude, communication and test results. The placement team uses it to pick the right interviews for you.",
+      "screen": "readiness"
+    },
+    {
+      "title": "Visual DSA",
+      "text": "Watch algorithms run step by step. Sorting, trees and graphs make sense when you can see them move.",
+      "screen": "dsa"
+    },
+    {
+      "title": "English speaking practice",
+      "text": "Speak, get scored instantly, and see your level on the CEFR scale from A1 to C2. Interviews need communication as much as code.",
+      "screen": "speaking"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "logoStrip": {
+    "label": "Our students now work at"
+  },
+  "placements": {
+    "eyebrow": "Placement record",
+    "title": "Real students. Real offers.",
+    "lead": "Every face here is a student we trained and placed. Tap a card to see their offer.",
+    "cta": "I want to be next",
+    "nextCardTitle": "You could be next",
+    "nextCardCta": "Book a free demo →",
+    "nextCardBadge": "Next batch",
+    "nextCardImage": "/media/img/next-you.jpg"
+  },
+  "stories": {
+    "eyebrow": "In their words",
+    "title": "Hear it from our students",
+    "lead": "{count} students on what changed for them. Tap any card to watch with sound."
+  },
+  "ceo": {
+    "eyebrow": "Our promise",
+    "cta": "Talk to us about your career"
+  },
+  "path": {
+    "eyebrow": "The path",
+    "title": "From day one to offer letter",
+    "lead": "Six steps. Every student goes through all of them, and the placement team joins from day one."
+  },
+  "demo": {
+    "eyebrow": "Watch before you join",
+    "title": "See a real class. Then sit in the next one free.",
+    "formTitle": "Book your free demo seat"
+  },
+  "lms": {
+    "eyebrow": "Built in-house",
+    "title": "A learning platform most institutes don't have",
+    "lead": "Every student gets our LMS from day one. This is where daily practice happens, and where we see who is ready for interviews."
+  },
+  "courses": {
+    "eyebrow": "Programs",
+    "title": "Pick the job. We'll train you for it."
+  },
+  "campus": {
+    "eyebrow": "Our campus · Lakshmipuram, Guntur",
+    "title": "Step inside",
+    "lead": "Come for a visit any day. Parents welcome."
+  },
+  "team": {
+    "eyebrow": "Our team",
+    "title": "The people behind your placement",
+    "lead": "{count} people who teach, mentor and stay with you until you're placed."
+  },
+  "gallery": {
+    "eyebrow": "Life at FAANG Tech Lab",
+    "title": "Classes, batches and our campus"
+  },
+  "reviews": {
+    "eyebrow": "Google reviews",
+    "title": "What students and parents say"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions students and parents ask us",
+    "lead": "Don't see yours? Ask us on WhatsApp and we'll reply the same day."
+  },
+  "finalCta": {
+    "title": "Your photo could be on our placement wall next.",
+    "text": "Sit in a free class this week. If it's not for you, no pressure.",
+    "ctaPrimary": "Book a free demo class",
+    "ctaWhatsapp": "WhatsApp us"
+  }
+}

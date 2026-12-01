@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>FAANG Tech Lab · Admin</title>
+    <link rel="icon" href="/favicon.ico" />
+  </head>
+  <body>
+    <!-- Decap CMS: edits the files in content/ and public/media/uploads/, then Netlify rebuilds the site. Settings in config.yml. -->
+    <script src="https://unpkg.com/decap-cms@3.17.3/dist/decap-cms.js"></script>
+    <script>
+      // Login is paused for now: on this computer (localhost) the admin opens straight to the content.
+      // It only skips the local one-click "Login" button. It never touches "Login with GitHub" (the live-site login).
+      (function () {
+        var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+        if (!local) return;
+        var tries = 0;
+        var timer = setInterval(function () {
+          tries++;
+          var btn = Array.prototype.find.call(document.querySelectorAll("button"), function (b) {
+            return b.textContent.trim() === "Login";
+          });
+          if (btn) btn.click();
+          var inside = document.querySelector('a[href^="#/collections"]');
+          if (inside || tries > 60) clearInterval(timer);
+        }, 250);
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+{
+  "companies": [
+    {
+      "name": "CriticalRiver",
+      "logo": "/media/logos/criticalriver.jpg",
+      "students": 7
+    },
+    {
+      "name": "Cognizant",
+      "logo": "/media/logos/cognizant.jpg",
+      "students": 4
+    },
+    {
+      "name": "TCS",
+      "logo": "/media/logos/tcs.jpg",
+      "students": 3
+    },
+    {
+      "name": "Genesys Info X",
+      "logo": "/media/logos/genesys-info-x.png",
+      "students": 1
+    },
+    {
+      "name": "Signitives",
+      "logo": "/media/logos/signitives.jpg",
+      "students": 1
+    },
+    {
+      "name": "AutoRABIT",
+      "logo": "/media/logos/autorabbit.png",
+      "students": 1
+    },
+    {
+      "name": "NForceOne",
+      "logo": "/media/logos/nforceone.jpg",
+      "students": 1
+    },
+    {
+      "name": "Infosys",
+      "logo": "/media/logos/infosys.png",
+      "students": 1
+    },
+    {
+      "name": "Accenture",
+      "logo": "/media/logos/accenture.jpg",
+      "students": 1
+    },
+    {
+      "name": "Airtel",
+      "logo": "/media/logos/airtel.png",
+      "students": 1
+    },
+    {
+      "name": "Etupyt",
+      "logo": "/media/logos/etupyt.png",
+      "students": 1
+    },
+    {
+      "name": "Centillion (Osmose)",
+      "logo": "/media/logos/centillion.jpg",
+      "students": 1
+    },
+    {
+      "name": "Spectrum Consultancy India",
+      "logo": "/media/logos/spectrum.jpg",
+      "students": 1
+    },
+    {
+      "name": "Image Infosystems",
+      "logo": "/media/logos/image-infosystems.png",
+      "students": 1
+    },
+    {
+      "name": "KijijiTech",
+      "logo": "/media/logos/kijijitech.jpg",
+      "students": 1
+    }
+  ]
+}

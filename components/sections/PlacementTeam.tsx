@@ -1,4 +1,4 @@
-import { assistance, assistanceFinePrint } from "@/data/content";
+import { assistance, assistanceFinePrint, assistanceText } from "@/data/content";
 import { Reveal } from "@/components/ui/bits";
 
 export function PlacementTeam() {
@@ -8,8 +8,8 @@ export function PlacementTeam() {
         <Reveal>
           <div className="grid gap-4 lg:grid-cols-[1fr_auto] lg:items-end">
             <div>
-              <span className="badge">100% placement assistance</span>
-              <h2 className="h2 mt-4">A team whose only job is getting you hired</h2>
+              <span className="badge">{assistanceText.badge}</span>
+              <h2 className="h2 mt-4">{assistanceText.title}</h2>
             </div>
             <p className="fine lg:max-w-[380px]">{assistanceFinePrint}</p>
           </div>

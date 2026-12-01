@@ -5,13 +5,13 @@ import { AnimatePresence, motion, useReducedMotion, useInView } from "motion/rea
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { placements } from "@/data/placements";
-import { ceo, stats } from "@/data/site";
+import { ceo, hero, stats } from "@/data/site";
 import { Face, Sample, TrackedLink } from "@/components/ui/bits";
 import { useUi } from "@/components/Providers";
 import { lpa } from "@/lib/utils";
 
 // Hero cards rotate through students placed at ₹5 LPA or more.
-const HERO_MIN_LPA = 5;
+const HERO_MIN_LPA = Number(hero.minLpa) || 0;
 const top = placements.filter((p) => p.package >= HERO_MIN_LPA).sort((a, b) => b.package - a.package);
 
 function Counter({ value, prefix = "", suffix = "", decimals = 0 }: { value: number; prefix?: string; suffix?: string; decimals?: number }) {
@@ -77,7 +77,7 @@ export function Hero() {
       <div className="wrap grid lg:grid-cols-[1fr_1.15fr] gap-[clamp(28px,4vw,56px)] items-center">
         <div>
           <motion.span className="badge" initial={reduce ? false : { opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
-            100% placement assistance · dedicated placement team
+            {hero.badge}
           </motion.span>
           <motion.h1
             className="text-[clamp(30px,8.4vw,60px)] lg:text-[clamp(40px,4.1vw,76px)] font-extrabold tracking-[-0.035em] leading-[1.08] my-[18px]"
@@ -85,21 +85,18 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.08 }}
           >
-            <span className="block whitespace-nowrap">Walk in a student.</span>
+            <span className="block whitespace-nowrap">{hero.line1}</span>
             <span className="block whitespace-nowrap">
-              Walk out <span className="mark">placed.</span>
+              {hero.line2} <span className="mark">{hero.highlight}</span>
             </span>
           </motion.h1>
-          <p className="lead mb-7">
-            Live classes in Java, DSA, MERN, Python, AI and Cybersecurity, taught by working engineers at our Guntur campus and online. Our placement
-            team stays with you until you have an offer letter.
-          </p>
+          <p className="lead mb-7">{hero.lead}</p>
           <div className="flex gap-3 flex-wrap mb-9">
             <TrackedLink event="cta_demo" params={{ where: "hero" }} className="btn" href="#demo">
-              Book a free demo class
+              {hero.ctaPrimary}
             </TrackedLink>
             <button className="btn btn-out" onClick={() => openVideo(ceo.video)}>
-              ▶ Watch the CEO&apos;s message
+              {hero.ctaVideo}
             </button>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-px bg-line border border-line rounded-[var(--r)] card-shadow overflow-hidden" aria-label="Placement numbers">
@@ -120,9 +117,9 @@ export function Hero() {
         <div className="relative pl-0 sm:pl-[30px] pt-2.5 pb-0 sm:pb-10">
           <div className="hero-photo relative rounded-[22px] overflow-hidden card-shadow aspect-[4/3.4]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/img/f3.jpg" alt="A live class in progress at the FAANG Tech Lab campus" className="w-full h-full object-cover scale-110" fetchPriority="high" />
+            <img src={hero.photo || "/media/img/f3.jpg"} alt={hero.photoLabel || "FAANG Tech Lab campus"} className="w-full h-full object-cover scale-110" fetchPriority="high" />
             <span className="live-dot absolute top-3.5 left-3.5 bg-white/95 rounded-full px-3 py-1.5 text-[12.5px] font-semibold flex gap-2 items-center">
-              Live class, Guntur campus
+              {hero.photoLabel}
             </span>
           </div>
 

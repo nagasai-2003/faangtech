@@ -48,7 +48,7 @@ export function TopBar() {
         <div className="wrap flex items-center justify-between gap-4 h-[var(--nav-h)]">
           <a href="#top" aria-label="FAANG Tech Lab home">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/img/logo.jpg" alt="FAANG tech lab, The Coding School" className="h-[42px] md:h-[52px] w-auto" />
+            <img src="/media/img/logo.jpg" alt="FAANG tech lab, The Coding School" className="h-[42px] md:h-[52px] w-auto" />
           </a>
           <nav aria-label="Main" className="hidden lg:block">
             <ul className="flex gap-7 text-[15px] font-medium text-ink2">

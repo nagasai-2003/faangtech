@@ -14,36 +14,12 @@ npm start          # serves /out locally to check the build
 
 ## Change the content (no coding needed)
 
-All text, numbers, people and photos live in three files in `data/`. Edit them, save, rebuild.
+Use the admin panel: **faangtechlab.com/admin** (on your laptop: `npm run dev`, then http://localhost:3100/admin/index.html, no login).
+Everything on the site is there: placements, logos, video reviews, Google reviews, hero numbers, CEO video, courses, LMS tour, photos, team, FAQ, every heading, TalentQuest links/dates/rules, phone, email, address and SEO.
 
-| What | Where |
-|---|---|
-| Phone, WhatsApp, email, address, top batch strip, hero numbers, CEO quote and video, demo-class video | `data/site.ts` |
-| Placement wall (faces, packages, companies) | `data/placements.ts` |
-| Company logos, student video stories, placement team, mentors, path steps, courses, LMS tour, campus photos, gallery, reviews, FAQ | `data/content.ts` |
+Full guide, including going live on Netlify: **[ADMIN.md](ADMIN.md)**.
 
-Anything still marked `sample: true` shows a small yellow "sample" tag on the page. Remove the tag when you put real data in.
-
-### Add a placed student
-1. Put a square photo (at least 600×600) in `public/students/`, e.g. `public/students/ravi-teja.jpg`.
-2. Add one line to `data/placements.ts`:
-   ```ts
-   { name: "Ravi Teja", photo: "/students/ravi-teja.jpg", company: "Infosys", companyLogo: "/logos/infosys.svg", package: 6.5, course: "Java FS", year: 2026, degree: "B.Tech CSE, 2025" },
-   ```
-   Optional: `video` (a YouTube id of their clip), `offer` (an offer-letter image with personal details blurred), `story` (one or two sentences).
-3. The highest package automatically becomes the big card. Filters for course and year build themselves.
-
-Only add students who agreed to be shown.
-
-### Company logos
-Put logo files (SVG, or PNG with a transparent background) in `public/logos/` and fill in `logo` for each company in `data/content.ts`.
-
-### Videos (CEO message, demo class, student stories)
-Upload to YouTube (unlisted is fine). Copy the id from the link (`youtube.com/watch?v=THIS_PART` or `youtube.com/shorts/THIS_PART`) into `youtubeId`. Until then, the play button shows a "video coming soon" screen.
-Videos only load when someone taps play, so the page stays fast on mobile data.
-
-### LMS screenshots
-The LMS tour uses built-in mock screens. To show a real screenshot, put it in `public/img/` and set `image: "/img/your-file.png"` on that feature in `data/content.ts`.
+The content itself lives in `content/*.json`. Photos and videos live in `public/media/` (admin uploads go to `public/media/uploads/`).
 
 ## Leads and tracking
 
@@ -64,10 +40,7 @@ Rebuild after changing `.env.local`.
 
 ## Deploy
 
-`npm run build` produces `/out`. Any of these works:
-
-- **Vercel or Netlify (recommended)**: connect the GitHub repo, build command `npm run build`, output folder `out`. Every push goes live.
-- **Your current host**: upload the contents of `out/` to the site's public folder, replacing the old files.
+Hosted on **Netlify** (settings in `netlify.toml`: build `npm run build`, publish `out`). Every push, and every save in the admin panel, rebuilds and goes live in about 1–2 minutes. Step-by-step setup, including the admin login and the domain: [ADMIN.md](ADMIN.md#put-it-online-one-time-setup-about-20-minutes).
 
 Keep the old site's files backed up until you've checked the new one live.
 

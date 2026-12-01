@@ -1,5 +1,6 @@
 import { team, type Member, type TeamGroup } from "@/data/content";
 import { Face, Reveal, SectionHead } from "@/components/ui/bits";
+import { sections as S, fill } from "@/data/site";
 
 const ORDER: TeamGroup[] = ["Leadership", "Trainers", "Operations & marketing", "AI research interns", "Campus ambassadors"];
 
@@ -25,7 +26,7 @@ export function Mentors() {
   return (
     <section id="team" className="section">
       <div className="wrap">
-        <SectionHead eyebrow="Our team" title="The people behind your placement" lead={`${team.length} people who teach, mentor and stay with you until you're placed.`} />
+        <SectionHead eyebrow={S.team.eyebrow} title={S.team.title} lead={fill(S.team.lead, team.length)} />
 
         <div className="grid gap-4 grid-cols-2 lg:grid-cols-4">
           {[lead, trainers].filter(Boolean).flatMap(({ people }) => people).map((m, i) => (

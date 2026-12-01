@@ -7,6 +7,7 @@ import { Face, Sample, SectionHead, TrackedLink } from "@/components/ui/bits";
 import { useUi } from "@/components/Providers";
 import { lpa } from "@/lib/utils";
 import { track } from "@/lib/track";
+import { sections as S, fill } from "@/data/site";
 
 const PAGE = 9;
 
@@ -33,11 +34,11 @@ export function PlacementWall() {
     <section id="placements" className="section">
       <div className="wrap">
         <SectionHead
-          eyebrow="Placement record"
-          title="Real students. Real offers."
+          eyebrow={S.placements.eyebrow}
+          title={S.placements.title}
           lead={
             <>
-              Every face here is a student we trained and placed. Tap a card to see their offer. <Sample show={isSample} />
+              {S.placements.lead} <Sample show={isSample} />
             </>
           }
           aside={
@@ -93,11 +94,11 @@ export function PlacementWall() {
               className="group bg-[#f3f7ff] border-2 border-dashed border-blue/40 rounded-[var(--r)] overflow-hidden grid grid-rows-[auto_1fr] transition-[box-shadow,border-color,translate] hover:-translate-y-1 hover:border-blue hover:shadow-[var(--shadow)]"
             >
               <div className="aspect-square grid place-items-center relative overflow-hidden">
-                {/* Drop an image at public/img/next-you.jpg (square) and it covers the silhouette; until then it hides itself. */}
+                {/* Drop an image at public/media/img/next-you.jpg (square) and it covers the silhouette; until then it hides itself. */}
                 {nextImg && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
-                    src="/img/next-you.jpg"
+                    src={S.placements.nextCardImage || "/media/img/next-you.jpg"}
                     alt=""
                     loading="lazy"
                     onError={() => setNextImg(false)}
@@ -109,12 +110,12 @@ export function PlacementWall() {
                   <path d="M12 100c0-24 17-38 38-38s38 14 38 38z" fill="currentColor" />
                   <text x="50" y="43" textAnchor="middle" fontSize="26" fontWeight="800" fill="#fff" fontFamily="var(--font-jakarta)">?</text>
                 </svg>
-                <span className="absolute z-[2] top-2.5 left-2.5 text-[11.5px] font-semibold bg-blue text-white rounded-full px-2.5 py-0.5">Next batch</span>
+                <span className="absolute z-[2] top-2.5 left-2.5 text-[11.5px] font-semibold bg-blue text-white rounded-full px-2.5 py-0.5">{S.placements.nextCardBadge}</span>
               </div>
               <div className="px-3.5 pt-3 pb-3.5 grid gap-1 content-start">
                 <span className="pkg text-lg">₹__ LPA</span>
-                <span className="font-semibold text-[15px]">You could be next</span>
-                <span className="text-[13px] font-semibold text-blue">Book a free demo →</span>
+                <span className="font-semibold text-[15px]">{S.placements.nextCardTitle}</span>
+                <span className="text-[13px] font-semibold text-blue">{S.placements.nextCardCta}</span>
               </div>
             </motion.a>
         </div>
@@ -126,7 +127,7 @@ export function PlacementWall() {
             </button>
           )}
           <TrackedLink event="cta_demo" params={{ where: "wall" }} className="btn" href="#demo">
-            I want to be next
+            {S.placements.cta}
           </TrackedLink>
         </div>
       </div>

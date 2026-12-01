@@ -1,0 +1,557 @@
+# FAANG Tech Lab admin panel (Decap CMS) — open at faangtechlab.com/admin
+# Every field here edits a file in content/. Saving commits to GitHub; Netlify rebuilds the site in ~1–2 minutes.
+# Paths are relative to the website repo root (the folder that has package.json).
+
+backend:
+  name: github
+  repo: nagasai-2003/faangtech
+  branch: main
+  base_url: https://api.netlify.com # Netlify handles the "Login with GitHub" step
+  commit_messages:
+    update: "Admin: update {{collection}} · {{slug}}"
+    uploadMedia: "Admin: upload {{path}}"
+    deleteMedia: "Admin: delete {{path}}"
+
+# On your laptop: run `npm run admin` next to `npm run dev`, open http://localhost:3100/admin/index.html — no login needed.
+local_backend: true
+
+site_url: https://faangtechlab.com
+display_url: https://faangtechlab.com
+logo_url: /media/img/logo.jpg
+
+# Every upload from the admin lands here.
+media_folder: public/media/uploads
+public_folder: /media/uploads
+
+collections:
+  # ───────────────────────────── PROOF: placements, logos, reviews ─────────────────────────────
+  - name: proof
+    label: "1 · Placements & reviews"
+    description: "Placed students, company logos, student video reviews and Google reviews."
+    editor: { preview: false }
+    files:
+      - name: placements
+        label: "Placed students (placement wall)"
+        file: content/placements.json
+        format: json
+        fields:
+          - label: "Students"
+            name: students
+            widget: list
+            summary: "{{fields.name}} · {{fields.company}} · ₹{{fields.package}} LPA"
+            hint: "Drag to reorder (the wall sorts by package anyway). Only add students who agreed to be shown."
+            add_to_top: true
+            fields:
+              - { label: "Name", name: name, widget: string }
+              - { label: "Photo", name: photo, widget: image, required: false, hint: "Square, at least 600×600, plain background. JPG under 300 KB." }
+              - { label: "Company", name: company, widget: string }
+              - { label: "Company logo", name: companyLogo, widget: image, required: false, hint: "Optional. Wide logo, JPG/PNG/SVG. If empty the company name is shown." }
+              - { label: "Package (LPA)", name: package, widget: number, value_type: float, min: 0, step: 0.1, hint: "Number only, e.g. 6.5" }
+              - label: "Course"
+                name: course
+                widget: select
+                required: false
+                options: ["Java FS", "MERN", "Python", "DSA", "AI", "Cybersecurity"]
+                hint: "Optional. When filled, a course filter appears on the wall."
+              - { label: "Year placed", name: year, widget: number, value_type: int, required: false, hint: "Optional, e.g. 2026. Adds a year filter." }
+              - { label: "Degree", name: degree, widget: string, required: false, hint: "Optional, e.g. B.Tech CSE, 2025" }
+              - { label: "Short story", name: story, widget: text, required: false, hint: "Optional. One or two sentences shown when the card is opened." }
+              - { label: "YouTube video id", name: video, widget: string, required: false, hint: "Optional. The part after watch?v= or shorts/" }
+              - { label: "Offer letter image", name: offer, widget: image, required: false, hint: "Optional. Blur personal details before uploading." }
+              - { label: "Mark as sample", name: sample, widget: boolean, required: false, default: false, hint: "Shows a small yellow 'sample' tag." }
+
+      - name: companies
+        label: "Company logos (scrolling strip)"
+        file: content/companies.json
+        format: json
+        fields:
+          - label: "Companies"
+            name: companies
+            widget: list
+            summary: "{{fields.name}}"
+            hint: "Drag to reorder. The strip scrolls in two rows."
+            fields:
+              - { label: "Company name", name: name, widget: string }
+              - { label: "Logo", name: logo, widget: image, required: false, hint: "Wide logo with little empty space around it, about 400×150." }
+              - { label: "Students placed here", name: students, widget: number, value_type: int, required: false, hint: "Optional. Shown when someone hovers the logo." }
+              - { label: "Mark as sample", name: sample, widget: boolean, required: false, default: false }
+
+      - name: stories
+        label: "Student video reviews"
+        file: content/stories.json
+        format: json
+        fields:
+          - label: "Videos"
+            name: videos
+            widget: list
+            summary: "{{fields.name}} · {{fields.note}}"
+            hint: "Order here = order on the page. Vertical (9:16) videos work best."
+            fields:
+              - { label: "Student name", name: name, widget: string }
+              - { label: "Line under the name", name: note, widget: string, required: false, hint: "e.g. FAANG Tech · Placed" }
+              - { label: "Quote", name: quote, widget: string, required: false, hint: "Words the student actually says in the video." }
+              - { label: "Video file (MP4)", name: src, widget: file, required: false, hint: "Vertical MP4, keep it under ~20 MB (export at 720p). Or use a YouTube id below instead." }
+              - { label: "…or YouTube id", name: youtubeId, widget: string, required: false, hint: "Use this for long or large videos." }
+              - { label: "Cover image", name: poster, widget: image, required: false, hint: "A still from the video, vertical." }
+              - { label: "Mark as sample", name: sample, widget: boolean, required: false, default: false }
+
+      - name: reviews
+        label: "Google reviews & rating"
+        file: content/reviews.json
+        format: json
+        fields:
+          - label: "Rating box"
+            name: rating
+            widget: object
+            fields:
+              - { label: "Score", name: score, widget: number, value_type: float, min: 0, max: 5, step: 0.1 }
+              - { label: "Number of reviews", name: count, widget: string, hint: "e.g. 300+" }
+              - { label: "Mark as sample", name: sample, widget: boolean, required: false, default: false }
+          - label: "Reviews"
+            name: reviews
+            widget: list
+            summary: "{{fields.name}} · {{fields.meta}}"
+            fields:
+              - { label: "Review text", name: text, widget: text }
+              - { label: "Name", name: name, widget: string }
+              - { label: "Course / place / year", name: meta, widget: string, required: false, hint: "e.g. Java Full Stack, 2026" }
+              - { label: "Mark as sample", name: sample, widget: boolean, required: false, default: false }
+
+  # ───────────────────────────── HOMEPAGE ─────────────────────────────
+  - name: home
+    label: "2 · Homepage"
+    description: "Top strip, hero and numbers, videos, path, courses, LMS tour, photos, FAQ and every heading."
+    editor: { preview: false }
+    files:
+      - name: announcement
+        label: "Top announcement strip"
+        file: content/announcement.json
+        format: json
+        fields:
+          - { label: "Show the strip", name: show, widget: boolean, default: true }
+          - { label: "Text", name: text, widget: string, hint: "e.g. New Java Full Stack batch starts 1 December" }
+          - { label: "Highlighted part", name: highlight, widget: string, required: false, hint: "e.g. 9 seats left" }
+          - { label: "Link text", name: cta, widget: string, required: false, hint: "e.g. Reserve a free demo seat" }
+
+      - name: hero
+        label: "Hero (top of the page) & numbers"
+        file: content/hero.json
+        format: json
+        fields:
+          - { label: "Green badge", name: badge, widget: string }
+          - { label: "Headline line 1", name: line1, widget: string, hint: "e.g. Walk in a student." }
+          - { label: "Headline line 2", name: line2, widget: string, hint: "e.g. Walk out" }
+          - { label: "Highlighted word (yellow)", name: highlight, widget: string, hint: "e.g. placed." }
+          - { label: "Paragraph", name: lead, widget: text }
+          - { label: "Main button", name: ctaPrimary, widget: string }
+          - { label: "Video button", name: ctaVideo, widget: string }
+          - { label: "Big photo", name: photo, widget: image, hint: "Landscape, about 1600×1300." }
+          - { label: "Photo label", name: photoLabel, widget: string }
+          - { label: "Show students from (LPA)", name: minLpa, widget: number, value_type: float, min: 0, step: 0.5, hint: "The rotating student cards show only packages at or above this." }
+          - label: "Numbers (4 boxes)"
+            name: stats
+            widget: object
+            fields:
+              - { label: "Mark as sample numbers", name: sample, widget: boolean, required: false, default: false }
+              - label: "Boxes"
+                name: boxes
+                widget: list
+                summary: "{{fields.prefix}}{{fields.value}}{{fields.suffix}} {{fields.label}}"
+                hint: "Four boxes look best. Numbers count up when they appear."
+                fields:
+                  - { label: "Number", name: value, widget: number, value_type: float, step: 0.1 }
+                  - { label: "Before the number", name: prefix, widget: string, required: false, hint: "e.g. ₹" }
+                  - { label: "After the number", name: suffix, widget: string, required: false, hint: "e.g. + or  LPA or ★" }
+                  - { label: "Decimal places", name: decimals, widget: number, value_type: int, min: 0, max: 2, required: false, default: 0 }
+                  - { label: "Label", name: label, widget: string, hint: "e.g. students placed" }
+
+      - name: videos
+        label: "CEO message & demo class videos"
+        file: content/videos.json
+        format: json
+        fields:
+          - label: "CEO message"
+            name: ceo
+            widget: object
+            fields:
+              - { label: "Name", name: name, widget: string }
+              - { label: "Role", name: role, widget: string }
+              - { label: "Photo", name: photo, widget: image }
+              - { label: "Quote", name: quote, widget: text }
+              - label: "Video"
+                name: video
+                widget: object
+                fields:
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Video file (MP4)", name: src, widget: file, required: false, hint: "Vertical MP4 under ~20 MB. Or use a YouTube id." }
+                  - { label: "…or YouTube id", name: youtubeId, widget: string, required: false }
+                  - { label: "Cover image", name: poster, widget: image, required: false }
+                  - { label: "Vertical video (9:16)", name: vertical, widget: boolean, default: true }
+                  - { label: "Length", name: length, widget: string, required: false, hint: "e.g. 1:18" }
+          - label: "Demo class video"
+            name: demo
+            widget: object
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "YouTube id", name: youtubeId, widget: string, required: false, hint: "Recommended for long class videos." }
+              - { label: "…or video file (MP4)", name: src, widget: file, required: false }
+              - { label: "Cover image", name: poster, widget: image, required: false }
+              - { label: "Length", name: length, widget: string, required: false, hint: "e.g. 12 min" }
+
+      - name: path
+        label: "Path to placement (6 steps)"
+        file: content/path.json
+        format: json
+        fields:
+          - label: "Steps"
+            name: steps
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Short line", name: text, widget: string }
+              - { label: "Details", name: detail, widget: text }
+              - { label: "Image", name: image, widget: image, required: false, hint: "Landscape 4:3, about 1400×1050." }
+
+      - name: assistance
+        label: "Placement assistance"
+        file: content/assistance.json
+        format: json
+        fields:
+          - { label: "Badge", name: badge, widget: string }
+          - { label: "Heading", name: title, widget: string }
+          - { label: "Fine print", name: finePrint, widget: text }
+          - label: "Points"
+            name: points
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Text", name: text, widget: string }
+
+      - name: courses
+        label: "Courses"
+        file: content/courses.json
+        format: json
+        fields:
+          - label: "Courses"
+            name: courses
+            widget: list
+            summary: "{{fields.name}} · {{fields.duration}}"
+            fields:
+              - { label: "Course name", name: name, widget: string }
+              - { label: "You become", name: role, widget: string }
+              - { label: "Duration", name: duration, widget: string }
+              - { label: "Mode", name: mode, widget: string, hint: "e.g. Campus or online" }
+              - { label: "You need", name: needs, widget: string }
+              - { label: "What you learn", name: learn, widget: list, field: { label: "Topic", name: topic, widget: string } }
+
+      - name: lms
+        label: "LMS tour"
+        file: content/lms.json
+        format: json
+        fields:
+          - label: "Features"
+            name: features
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Text", name: text, widget: text }
+              - label: "Built-in screen"
+                name: screen
+                widget: select
+                options:
+                  - { label: "Code editor (CodeArena)", value: code }
+                  - { label: "Company prep", value: company }
+                  - { label: "Proctored test", value: test }
+                  - { label: "Readiness score", value: readiness }
+                  - { label: "Visual DSA", value: dsa }
+                  - { label: "Speaking practice", value: speaking }
+              - { label: "Real screenshot (optional)", name: image, widget: image, required: false, hint: "If set, replaces the built-in screen. Landscape 16:10." }
+
+      - name: photos
+        label: "Campus tour & gallery photos"
+        file: content/photos.json
+        format: json
+        fields:
+          - label: "Campus tour (scrolls sideways)"
+            name: campus
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Photo", name: src, widget: image, hint: "Landscape, about 1600×1000." }
+              - { label: "Caption", name: title, widget: string }
+              - { label: "Description (for screen readers)", name: alt, widget: string, required: false }
+          - label: "Gallery (first photo is large, up to 5)"
+            name: gallery
+            widget: list
+            summary: "{{fields.caption}}"
+            fields:
+              - { label: "Photo", name: src, widget: image }
+              - { label: "Caption", name: caption, widget: string }
+
+      - name: faq
+        label: "FAQ"
+        file: content/faq.json
+        format: json
+        fields:
+          - label: "Questions"
+            name: questions
+            widget: list
+            summary: "{{fields.q}}"
+            fields:
+              - { label: "Question", name: q, widget: string }
+              - { label: "Answer", name: a, widget: text }
+
+      - name: sections
+        label: "Section headings & small texts"
+        file: content/sections.json
+        format: json
+        description: "Write {count} where the number of items should appear."
+        fields:
+          - label: "Logo strip"
+            name: logoStrip
+            widget: object
+            collapsed: true
+            fields: [{ label: "Label", name: label, widget: string }]
+          - label: "Placement wall"
+            name: placements
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Paragraph", name: lead, widget: text }
+              - { label: "Button", name: cta, widget: string }
+              - { label: "'Next' card: badge", name: nextCardBadge, widget: string }
+              - { label: "'Next' card: title", name: nextCardTitle, widget: string }
+              - { label: "'Next' card: link text", name: nextCardCta, widget: string }
+              - { label: "'Next' card: image", name: nextCardImage, widget: image, required: false, hint: "Square, face hidden works best." }
+          - label: "Student video reviews"
+            name: stories
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Paragraph", name: lead, widget: text }
+          - label: "CEO message"
+            name: ceo
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Button", name: cta, widget: string }
+          - label: "Path to placement"
+            name: path
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Paragraph", name: lead, widget: text }
+          - label: "Demo class"
+            name: demo
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Form title", name: formTitle, widget: string }
+          - label: "LMS tour"
+            name: lms
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Paragraph", name: lead, widget: text }
+          - label: "Courses"
+            name: courses
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+          - label: "Campus tour"
+            name: campus
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Paragraph", name: lead, widget: text }
+          - label: "Our team"
+            name: team
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Paragraph", name: lead, widget: text }
+          - label: "Gallery"
+            name: gallery
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+          - label: "Google reviews"
+            name: reviews
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+          - label: "FAQ"
+            name: faq
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Small heading", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Paragraph", name: lead, widget: text }
+          - label: "Final call to action"
+            name: finalCta
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Paragraph", name: text, widget: text }
+              - { label: "Main button", name: ctaPrimary, widget: string }
+              - { label: "WhatsApp button", name: ctaWhatsapp, widget: string }
+
+  # ───────────────────────────── TEAM ─────────────────────────────
+  - name: people
+    label: "3 · Team"
+    editor: { preview: false }
+    files:
+      - name: team
+        label: "Our team"
+        file: content/team.json
+        format: json
+        fields:
+          - label: "People"
+            name: people
+            widget: list
+            summary: "{{fields.name}} · {{fields.role}} ({{fields.group}})"
+            hint: "Leadership and Trainers show as large cards. Order here = order on the page."
+            fields:
+              - label: "Group"
+                name: group
+                widget: select
+                options: ["Leadership", "Trainers", "Operations & marketing", "AI research interns", "Campus ambassadors"]
+              - { label: "Name", name: name, widget: string }
+              - { label: "Role", name: role, widget: string }
+              - { label: "Extra line", name: note, widget: string, required: false, hint: "Optional, e.g. Java · 9+ yrs at JPMorgan" }
+              - { label: "Photo", name: photo, widget: image, hint: "Portrait 4:5, at least 640×800." }
+
+  # ───────────────────────────── TALENTQUEST ─────────────────────────────
+  - name: talentquest
+    label: "4 · TalentQuest"
+    description: "faangtechlab.com/talent-quest — the page the printed QR codes open."
+    editor: { preview: false }
+    files:
+      - name: tq
+        label: "TalentQuest page"
+        file: content/talentquest.json
+        format: json
+        fields:
+          - { label: "Registration link", name: registerUrl, widget: string, required: false, hint: "Google Form / LMS link. If empty, Register buttons open WhatsApp." }
+          - { label: "Test link", name: testUrl, widget: string, required: false, hint: "Paste on exam day. The page turns green and shows 'Start the test'." }
+          - { label: "Results link", name: resultsUrl, widget: string, required: false, hint: "Optional. Shows a 'See the results' link." }
+          - { label: "Registration closes", name: registrationCloses, widget: datetime, required: false, format: "YYYY-MM-DDTHH:mm", date_format: "DD MMM YYYY", time_format: "h:mm A", picker_utc: false, hint: "India time. Shows a live countdown." }
+          - { label: "Exam date & time", name: examDate, widget: datetime, required: false, format: "YYYY-MM-DDTHH:mm", date_format: "DD MMM YYYY", time_format: "h:mm A", picker_utc: false }
+          - { label: "Results date", name: resultsDate, widget: datetime, required: false, format: "YYYY-MM-DDTHH:mm", date_format: "DD MMM YYYY", time_format: "h:mm A", picker_utc: false }
+          - { label: "Exam name", name: name, widget: string }
+          - { label: "Tagline", name: tagline, widget: string }
+          - { label: "Promise line", name: promise, widget: string }
+          - { label: "Scholarship amount", name: scholarshipPool, widget: string, hint: "e.g. ₹10 Lakh" }
+          - { label: "Mode", name: mode, widget: string, hint: "e.g. Online" }
+          - { label: "Fee", name: fee, widget: string, required: false, hint: "e.g. Free or ₹199. Empty hides it." }
+          - { label: "Who can apply", name: eligibility, widget: string }
+          - { label: "Duration", name: duration, widget: string, required: false, hint: "e.g. 60 minutes" }
+          - label: "What you win"
+            name: benefits
+            widget: list
+            summary: "{{fields.title}}"
+            fields: [{ label: "Title", name: title, widget: string }, { label: "Text", name: text, widget: string }]
+          - label: "Scholarships apply to"
+            name: tracks
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Course", name: title, widget: string }
+              - { label: "Icon", name: icon, widget: select, required: false, options: ["java", "python", "ai", "ds", "da"] }
+          - label: "How it works (steps)"
+            name: steps
+            widget: list
+            summary: "{{fields.title}}"
+            fields: [{ label: "Title", name: title, widget: string }, { label: "Text", name: text, widget: text }]
+          - label: "What the test covers"
+            name: topics
+            widget: list
+            summary: "{{fields.title}}"
+            fields: [{ label: "Topic", name: title, widget: string }, { label: "Text", name: text, widget: string }]
+          - label: "Test rules"
+            name: rules
+            widget: list
+            field: { label: "Rule", name: rule, widget: text }
+          - label: "Terms & conditions"
+            name: terms
+            widget: list
+            field: { label: "Term", name: term, widget: text }
+          - label: "FAQ"
+            name: faq
+            widget: list
+            summary: "{{fields.q}}"
+            fields: [{ label: "Question", name: q, widget: string }, { label: "Answer", name: a, widget: text }]
+
+  # ───────────────────────────── SETTINGS ─────────────────────────────
+  - name: settings
+    label: "5 · Settings"
+    description: "Phone, WhatsApp, email, address, links, Google search text, footer."
+    editor: { preview: false }
+    files:
+      - name: settings
+        label: "Business details, SEO & footer"
+        file: content/settings.json
+        format: json
+        fields:
+          - { label: "Business name", name: name, widget: string }
+          - { label: "Company (legal) name", name: legalName, widget: string }
+          - { label: "Website address", name: url, widget: string }
+          - { label: "Tagline", name: tagline, widget: string }
+          - { label: "Phone (as shown)", name: phone, widget: string, hint: "e.g. +91 81794 23238" }
+          - { label: "WhatsApp number", name: whatsapp, widget: string, hint: "Country code + number, digits only, e.g. 918179423238" }
+          - { label: "Email", name: email, widget: string }
+          - { label: "Address", name: address, widget: text }
+          - { label: "Google Maps link", name: mapsUrl, widget: string }
+          - { label: "Google reviews link", name: googleReviewsUrl, widget: string }
+          - { label: "Opening hours", name: hours, widget: string }
+          - { label: "LMS login link", name: lmsUrl, widget: string }
+          - label: "Social links"
+            name: social
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "LinkedIn", name: linkedin, widget: string, required: false }
+              - { label: "Instagram", name: instagram, widget: string, required: false }
+              - { label: "YouTube", name: youtube, widget: string, required: false }
+          - label: "Google search & sharing"
+            name: seo
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Page title (Google)", name: title, widget: string, hint: "About 60 characters." }
+              - { label: "Description (Google)", name: description, widget: text, hint: "About 155 characters." }
+              - { label: "Title when shared on WhatsApp", name: shareTitle, widget: string }
+              - { label: "Image when shared", name: shareImage, widget: image, hint: "Landscape 1200×630 works best." }
+          - label: "Footer"
+            name: footer
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "About text", name: blurb, widget: text }
+              - { label: "Fine print", name: finePrint, widget: string }

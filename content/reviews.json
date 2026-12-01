@@ -1,0 +1,27 @@
+{
+  "rating": {
+    "score": 4.9,
+    "count": "300+",
+    "sample": true
+  },
+  "reviews": [
+    {
+      "text": "I joined with zero coding. The trainers explained every line, and the mock interviews made the real one feel easy. Placed in my first drive.",
+      "name": "Sample student",
+      "meta": "Java Full Stack, 2026",
+      "sample": true
+    },
+    {
+      "text": "The LMS is what made the difference. 300 problems in CodeArena before my interview, and the company prep pack had the exact pattern they asked.",
+      "name": "Sample student",
+      "meta": "DSA + MERN, 2025",
+      "sample": true
+    },
+    {
+      "text": "As a parent I visited the campus first. The placement team called us every month with my son's progress. He is now working in Hyderabad.",
+      "name": "Sample parent",
+      "meta": "Guntur",
+      "sample": true
+    }
+  ]
+}

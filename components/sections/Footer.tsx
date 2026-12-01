@@ -7,15 +7,15 @@ export function Footer() {
       <div className="wrap grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-8">
         <div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/img/logo.jpg" alt="FAANG tech lab" className="h-[38px] w-auto mb-3" />
-          <p className="text-muted text-[14.5px] max-w-[40ch]">The coding school in Guntur. Live classes, our own LMS, and a placement team that works with you until you&apos;re hired.</p>
+          <img src="/media/img/logo.jpg" alt="FAANG tech lab" className="h-[38px] w-auto mb-3" />
+          <p className="text-muted text-[14.5px] max-w-[40ch]">{site.footer?.blurb}</p>
         </div>
         <div>
           <h4 className="text-[15px] mb-3">Courses</h4>
           <ul className="grid gap-2 text-muted text-[14.5px]">
             {courses.map((c) => (
               <li key={c.name}>
-                <a href="#courses" className="hover:text-blue">
+                <a href="/#courses" className="hover:text-blue">
                   {c.name}
                 </a>
               </li>
@@ -54,7 +54,7 @@ export function Footer() {
           <span>
             © {new Date().getFullYear()} {site.legalName}
           </span>
-          <span>100% placement assistance applies to students who complete the course and its assessments.</span>
+          <span>{site.footer?.finePrint}</span>
         </div>
       </div>
     </footer>

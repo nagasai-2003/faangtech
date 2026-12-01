@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { courses } from "@/data/content";
 import { wa } from "@/data/site";
 import { SectionHead, TrackedLink } from "@/components/ui/bits";
+import { sections as S } from "@/data/site";
 
 export function Courses() {
   const [i, setI] = useState(0);
@@ -12,7 +13,7 @@ export function Courses() {
   return (
     <section id="courses" className="section bg-soft">
       <div className="wrap">
-        <SectionHead eyebrow="Programs" title="Pick the job. We'll train you for it." />
+        <SectionHead eyebrow={S.courses.eyebrow} title={S.courses.title} />
         <div role="tablist" aria-label="Courses" className="no-scrollbar flex gap-2 overflow-x-auto pb-1.5 mb-[22px]" data-lenis-prevent-horizontal>
           {courses.map((x, k) => (
             <button key={x.name} role="tab" id={`tab-${k}`} aria-controls="course-panel" aria-selected={i === k} className="pill" onClick={() => setI(k)}>

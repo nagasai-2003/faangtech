@@ -1,14 +1,15 @@
 import { rating, reviews } from "@/data/content";
 import { site } from "@/data/site";
 import { Face, Reveal, Sample, SectionHead } from "@/components/ui/bits";
+import { sections as S } from "@/data/site";
 
 export function Reviews() {
   return (
     <section className="section bg-soft">
       <div className="wrap">
         <SectionHead
-          eyebrow="Google reviews"
-          title="What students and parents say"
+          eyebrow={S.reviews.eyebrow}
+          title={S.reviews.title}
           aside={
             <a href={site.googleReviewsUrl} target="_blank" rel="noopener" className="flex gap-4 items-center group">
               <b className="font-display text-[52px] font-extrabold tracking-[-0.04em] leading-none">{rating.score}</b>

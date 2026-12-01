@@ -3,10 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev -p 3100",
+    "dev": "node scripts/dev.mjs",
     "build": "next build",
     "start": "npx serve out -l 3100",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "admin": "PORT=8081 decap-server",
+    "dev:site": "next dev -p 3100"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
@@ -22,6 +24,7 @@
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "decap-server": "3.11.6",
     "postcss": "^8.5.33",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3"

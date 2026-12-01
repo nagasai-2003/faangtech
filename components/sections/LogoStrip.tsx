@@ -1,6 +1,7 @@
 import { companies, type Company } from "@/data/content";
 import { Sample } from "@/components/ui/bits";
 import { BRAND_COLORS } from "@/lib/utils";
+import { sections as S } from "@/data/site";
 
 function Logo({ c, i }: { c: Company; i: number }) {
   return (
@@ -28,7 +29,7 @@ export function LogoStrip() {
   return (
     <div className="py-11 border-y border-line bg-soft" aria-label="Companies our students work at">
       <p className="text-center font-semibold text-muted text-sm mb-[22px]">
-        Our students now work at <Sample show={isSample}>logos are placeholders</Sample>
+        {S.logoStrip.label} <Sample show={isSample}>logos are placeholders</Sample>
       </p>
       <div className="grid gap-3.5">
         {rows.map((row, r) => (

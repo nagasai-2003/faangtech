@@ -6,6 +6,7 @@ import { lmsFeatures } from "@/data/content";
 import { SectionHead } from "@/components/ui/bits";
 import { LmsScreen, Window } from "@/components/sections/LmsScreens";
 import { pad2 } from "@/lib/utils";
+import { sections as S } from "@/data/site";
 
 export function LmsTour() {
   const [active, setActive] = useState(0);
@@ -25,9 +26,9 @@ export function LmsTour() {
     <section id="lms" className="section">
       <div className="wrap">
         <SectionHead
-          eyebrow="Built in-house"
-          title="A learning platform most institutes don't have"
-          lead="Every student gets our LMS from day one. This is where daily practice happens, and where we see who is ready for interviews."
+          eyebrow={S.lms.eyebrow}
+          title={S.lms.title}
+          lead={S.lms.lead}
         />
         <div className="grid lg:grid-cols-[1fr_1.25fr] gap-[clamp(28px,5vw,72px)]">
           <div>

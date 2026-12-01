@@ -1,0 +1,21 @@
+{
+  "ceo": {
+    "name": "T. Naga Sai Bhavani Eswar",
+    "role": "CEO, FAANG Tech Lab",
+    "photo": "/media/team/naga-sai-bhavani-eswar.jpg",
+    "quote": "If you put in the work, we won't stop until you're placed.",
+    "video": {
+      "title": "A message from our CEO",
+      "src": "/media/videos/ceo-message.mp4",
+      "poster": "/media/videos/ceo-message.jpg",
+      "vertical": true,
+      "length": "1:18"
+    }
+  },
+  "demo": {
+    "title": "Java demo class",
+    "youtubeId": "",
+    "poster": "/media/img/f1.jpg",
+    "length": "12 min"
+  }
+}
