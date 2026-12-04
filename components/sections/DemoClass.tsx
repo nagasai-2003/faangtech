@@ -112,7 +112,19 @@ export function LeadForm({ idPrefix = "lead" }: { idPrefix?: string }) {
       document.getElementById(id(errs.name ? "name" : "phone"))?.focus();
       return;
     }
-    submit({ name: name.trim().replace(/\s+/g, " "), phone, course, mode });
+    const lead = { name: name.trim().replace(/\s+/g, " "), phone, course, mode };
+    if (!ENDPOINT) {
+      // No email/endpoint: open WhatsApp straight away with the booking prefilled (in the click, so it isn't blocked).
+      track("generate_lead", { course: lead.course, mode: lead.mode, saved: "whatsapp" });
+      track("contact_whatsapp", { where: "form_submit" });
+      const url = wa(waText(lead));
+      const tab = window.open(url, "_blank");
+      if (tab) tab.opener = null;
+      else location.href = url;
+      setState({ kind: "done", lead, saved: false });
+      return;
+    }
+    submit(lead);
   }
 
   if (state.kind === "done") {
@@ -130,7 +142,7 @@ export function LeadForm({ idPrefix = "lead" }: { idPrefix?: string }) {
         <p className="text-ink2 max-w-[42ch]">
           {saved
             ? "Our team will call you within 30 minutes (9am–8pm) to fix your demo slot."
-            : "Tap below to send your booking to us on WhatsApp. We'll confirm your demo slot there."}
+            : "WhatsApp opened with your booking. Just press send and we'll confirm your demo slot there. Didn't open? Tap below."}
         </p>
         <a
           className="btn btn-wa mt-1"
