@@ -9,7 +9,8 @@
     "lint": "tsc --noEmit",
     "admin": "PORT=8081 decap-server",
     "dev:site": "next dev -p 3100",
-    "assets:sync": "node scripts/cloudinary-sync.mjs"
+    "assets:sync": "node scripts/cloudinary-sync.mjs",
+    "publish": "node scripts/publish.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

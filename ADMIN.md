@@ -59,7 +59,17 @@ npm run dev
 
 This starts the website **and** the admin's local helper together. Then open **http://localhost:3100/admin/index.html**. It opens straight to the content: no login on this computer (login is paused until we go live).
 
-Edit anything → **Publish → Publish now** → "Entry saved". The change is written straight into `content/` and shows on http://localhost:3100 right away. Commit and push afterwards so it goes live.
+Edit anything → **Publish → Publish now** → "Entry saved". The change is written straight into `content/` and shows on http://localhost:3100 right away.
+
+To put your edits on the live site, run (in a second terminal, in the same folder):
+
+```bash
+npm run publish
+```
+
+It saves the admin edits (`content/` and uploaded files) and sends them to GitHub; Netlify updates the live site in about 2 minutes.
+
+> The live site's `/admin` has no login and shows these steps instead. Editing happens only on a computer with this project.
 
 > If you see **"Login with GitHub"**, the local helper isn't running: stop and run `npm run dev` again (or run `npm run admin` in a second terminal).
 > The GitHub login is only for the live site and is switched on later (steps below).
