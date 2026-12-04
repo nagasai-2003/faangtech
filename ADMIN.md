@@ -72,10 +72,15 @@ We use **Netlify**: free for a site this size, rebuilds the site automatically o
 
 ### 1–2. GitHub repository ✅ done
 The website lives at **https://github.com/nagasai-2003/faangtech** (the repo's top level is this `web` folder), and the admin is already pointed at it (`repo: nagasai-2003/faangtech` in `public/admin/config.yml`).
-To send new local changes there later:
+Commit your local changes, then send them there:
 ```bash
-cd ~/DJSAI/CODES && git subtree push --prefix=Projects/faangtechlab-site/web https://github.com/nagasai-2003/faangtech.git main
+cd ~/DJSAI/CODES && sh Projects/faangtechlab-site/web/scripts/push-site.sh
 ```
+Bring GitHub's latest (admin saves, teammates' pushes) to this laptop first:
+```bash
+cd ~/DJSAI/CODES && sh Projects/faangtechlab-site/web/scripts/pull-site.sh
+```
+Both stop instead of overwriting work that exists only on one side.
 
 ### 3. Create the site on Netlify
 1. app.netlify.com → **Sign up with GitHub**.
